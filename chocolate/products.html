@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en" data-title-en="Our products — Noirvana" data-title-th="ผลิตภัณฑ์ของเรา — Noirvana">
+<html lang="en" data-title-en="Order — Noirvana" data-title-th="สั่งซื้อ — Noirvana">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Our products — Noirvana</title>
-<meta name="description" content="Dark Chocolate, Ceremonial Cacao and the Signature Collection: small-batch chocolate from Noirvana.">
+<title>Order — Noirvana</title>
+<meta name="description" content="Pre-order Noirvana dark chocolate and ceremonial cacao. Order by Friday, delivered Sunday in Bangkok and nearby.">
 <meta name="theme-color" content="#0F0907">
-<meta property="og:title" content="Our products — Noirvana"><meta property="og:description" content="Dark Chocolate, Ceremonial Cacao and the Signature Collection: small-batch chocolate from Noirvana."><meta property="og:image" content="https://noirvana.cc/chocolate/assets/img/bars.jpg">
+<meta property="og:title" content="Order — Noirvana"><meta property="og:description" content="Pre-order Noirvana dark chocolate and ceremonial cacao. Order by Friday, delivered Sunday in Bangkok and nearby."><meta property="og:image" content="https://noirvana.cc/chocolate/assets/img/bars.jpg">
 <link rel="icon" href="assets/logo/mark-gold.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500&family=Outfit:wght@400;700&family=Noto+Sans+Thai:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
@@ -22,22 +22,37 @@
     <div class="lang keep" role="group" aria-label="Language"><button data-l="en" aria-pressed="true">EN</button><button data-l="th" aria-pressed="false">TH</button></div>
   </nav>
 </header>
-<main id="main">
-<section class="p-hero"><p class="eyebrow" data-i18n="p.eyebrow">Our products</p><h1 data-i18n="p.title">Three ways to begin</h1><p class="lead" data-i18n="p.lead">Small batches, made slowly. More to come.</p></section>
-<section class="products">
-  <article class="product reveal"><div class="ph"><img src="assets/img/bars.jpg" alt="Noirvana dark chocolate bars next to cacao beans" style="object-position:70% 42%" loading="lazy"></div>
-    <div class="body"><p class="eyebrow"><span>01</span><span data-i18n="p1.tag">Bars</span></p><h2 data-i18n="p1.t">Dark Chocolate</h2><p class="d" data-i18n="p1.d">Smooth, deep and quietly bittersweet. Our everyday bar, made from bean to bar in small batches.</p></div></article>
-  <article class="product reveal"><div class="ph"><img src="assets/img/bars.jpg" alt="Roasted cacao beans" style="object-position:35% 92%;transform:scale(1.7);transform-origin:35% 92%" loading="lazy"></div>
-    <div class="body"><p class="eyebrow"><span>02</span><span data-i18n="p2.tag">Cacao</span></p><h2 data-i18n="p2.t">Ceremonial Cacao</h2><p class="d" data-i18n="p2.d">Pure cacao in its most traditional form, for slow mornings and mindful rituals.</p></div></article>
-  <article class="product reveal"><div class="ph"><img src="assets/img/pieces.jpg" alt="Hand-finished Noirvana chocolate pieces filled with fruit and nuts" style="object-position:55% 55%" loading="lazy"></div>
-    <div class="body"><p class="eyebrow"><span>03</span><span data-i18n="p3.tag">Pieces</span></p><h2 data-i18n="p3.t">Signature Collection</h2><p class="d" data-i18n="p3.d">Hand-finished pieces filled with fruit and nuts. A little box of everything we love.</p></div></article>
+<main id="main" class="order">
+<section class="o-head"><p class="eyebrow" data-o="eyebrow">Pre-order</p><h1 data-o="title">Order our chocolate</h1><p data-o="lead">Choose what you like, then send your order to us on LINE.</p>
+  <ol class="how"><li data-o="s1">Order by Friday midnight</li><li data-o="s2">We make it on Saturday</li><li data-o="s3">Delivered on Sunday</li></ol>
+  <p class="date" id="date"></p><p class="area" data-o="area">Bangkok and nearby only. Motorbike delivery ฿100.</p>
+  <noscript><p>Please message us on LINE to order.</p></noscript></section>
+<section class="o-sec"><h2 data-o="sets">Gift box sets</h2><img class="o-img" src="assets/img/pieces.jpg" alt="Noirvana chocolate pieces with fruit and nuts"><div id="sets"></div></section>
+<section class="o-sec"><h2 data-o="single">Choose your flavor</h2><img class="o-img" src="assets/img/bars.jpg" alt="Noirvana chocolate bars and cacao beans"><p data-o="singleD"></p><p class="hint" data-o="scale"></p><div id="flavors"></div></section>
+<section class="o-sec"><h2 data-o="cacao">Ceremonial cacao</h2><p data-o="cacaoD"></p><div id="cacao"></div></section>
+<section class="o-sec" id="checkout"><h2 data-o="details">Delivery details</h2>
+  <label class="field"><span data-o="name"></span><input id="name" autocomplete="name"></label>
+  <label class="field"><span data-o="phone"></span><input id="phone" type="tel" autocomplete="tel"></label>
+  <label class="check"><input type="checkbox" id="gift"><span data-o="gift"></span></label>
+  <div id="ownAddress"><label class="field"><span data-o="address"></span><textarea id="address" rows="3" autocomplete="street-address"></textarea></label></div>
+  <div id="giftFields" hidden><label class="field"><span data-o="rname"></span><input id="rname" ></label><label class="field"><span data-o="rphone"></span><input id="rphone" type="tel"></label><label class="field"><span data-o="raddress"></span><textarea id="raddress" rows="3" ></textarea></label><label class="field"><span data-o="note"></span><textarea id="note" rows="3" maxlength="200"></textarea></label></div>
+  <h2 data-o="summary">Your order</h2>
+  <ul id="summary" class="summary"></ul>
+  <p data-o="pay"></p>
+  <p id="status" class="status" role="status"></p>
+  <button type="button" class="btn big" id="send"><span data-o="send">Send order on LINE</span><span class="arrow" aria-hidden="true">→</span></button>
+  <p class="hint" data-o="help"></p>
+  <div class="alt"><button type="button" class="ghost" id="copy" data-o="copy">Copy order</button><a class="ghost" id="chat" target="_blank" rel="noopener" data-o="chat">Open our LINE chat</a></div>
+  <textarea id="fallback" rows="8" hidden readonly></textarea>
 </section>
+<div class="orderbar" id="bar" hidden><span id="barText"></span><button type="button" class="btn" id="review"><span data-o="review">Review order</span></button></div>
 </main>
 <footer class="foot" id="contact">
   <a class="logo" href="index.html" aria-label="Noirvana home"><img src="assets/logo/logo-gold.png" alt="Noirvana"></a>
   <div><h4 data-i18n="foot.explore">Explore</h4><ul><li><a href="chapters/bean-sourcing.html" data-i18n="c1.t">Bean sourcing</a></li><li><a href="chapters/roast-winnow.html" data-i18n="c2.t">Roast & Winnow</a></li><li><a href="chapters/grind-conch.html" data-i18n="c3.t">Grind & Conch</a></li><li><a href="chapters/temper-mold.html" data-i18n="c4.t">Temper & Mold</a></li></ul></div>
-  <div><h4 data-i18n="foot.follow">Follow us</h4><ul><li><a href="https://www.instagram.com/noirvana.cc" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/noirvana.cc" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://line.me/R/ti/p/@noirvana.cc" target="_blank" rel="noopener">LINE OA</a></li><li>noirvana.cc</li></ul></div>
+  <div><h4 data-i18n="foot.follow">Follow us</h4><ul><li><a href="https://www.instagram.com/noirvana.cc" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/noirvana.cc" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://line.me/R/ti/p/%40028lpadi" target="_blank" rel="noopener">LINE OA</a></li><li>noirvana.cc</li></ul></div>
   <div class="small"><span>© 2026 Noirvana. <span data-i18n="foot.rights">All rights reserved.</span></span><span>Life well lived.</span></div>
 </footer>
 <script src="assets/js/main.js"></script>
+<script src="assets/js/order.js"></script>
 </body></html>

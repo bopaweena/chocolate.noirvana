@@ -44,22 +44,21 @@ html[lang="th"] .nav{letter-spacing:.04em}
   .nav{gap:14px}
 }
 
-/* Buttons: cream pill + joined arrow circle */
-.btn{display:inline-flex;gap:2px;align-items:stretch;font-size:15px;letter-spacing:.04em}
-.btn span{display:grid;place-items:center;height:52px}
-.btn .label{background:var(--gold-soft);color:#17100b;border-radius:999px;padding:0 26px;transition:background .2s}
-.btn .arrow{width:52px;background:#33241b;color:var(--text);border-radius:999px;transition:transform .25s,background .2s}
-.btn:hover .label{background:#d9c496}.btn:hover .arrow{transform:translateX(4px);background:#42301f}
+/* Buttons: one gold pill; the arrow follows the label and nudges on hover */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:52px;padding:0 28px;border-radius:999px;background:var(--gold-soft);color:#17100b;font-size:15px;letter-spacing:.04em;transition:background .2s,box-shadow .2s}
+.btn .arrow{display:inline-block;transition:transform .25s}
+.btn:hover{background:#e2cd9c;box-shadow:0 0 24px rgba(226,205,156,.28)}
+.btn:hover .arrow{transform:translateX(5px)}
 
 /* Hero */
 .hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:140px var(--gutter) 80px;position:relative;overflow:hidden}
 .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at 50% 40%,rgba(166,139,91,.18),transparent 70%)}
 .hero > *{position:relative}
-.hero .hero-choc{width:min(440px,78vw);height:auto;margin:0 auto 22px;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55))}
-.hero .wordmark{width:min(300px,58vw);height:auto;margin:0 auto 34px}
+.hero .hero-shot{position:relative;width:min(440px,78vw);margin:0 auto 40px}
+.hero .hero-shot::before{content:"";position:absolute;inset:-28% -24%;background:radial-gradient(closest-side,rgba(255,190,105,.42),rgba(214,140,60,.18) 55%,transparent);filter:blur(18px);pointer-events:none}
+.hero .hero-choc{position:relative;width:100%;height:auto;filter:drop-shadow(0 0 26px rgba(255,188,105,.35)) drop-shadow(0 30px 40px rgba(0,0,0,.5))}
 .hero h1{font-weight:700;font-size:clamp(40px,7vw,104px);line-height:1;text-transform:uppercase;letter-spacing:.01em}
 html[lang="th"] .hero h1{text-transform:none;line-height:1.15}
-.hero h1 small{font-size:.5em;font-weight:400;color:var(--gold-soft)}
 .hero p{max-width:560px;margin:28px auto 36px;color:var(--muted);font-size:20px}
 
 /* Chapters */
@@ -95,26 +94,54 @@ html[lang="th"] .story h2{text-transform:none;line-height:1.15}
 .story p{font-size:20px;color:#e6d9c8;max-width:640px;margin:0 auto 36px}
 .band{height:140px;background:var(--band)}
 
-/* Products page */
-.p-hero{padding:170px var(--gutter) 56px;text-align:center}
-.p-hero h1{font:700 clamp(40px,6.4vw,96px)/1 var(--font-head);text-transform:uppercase;margin-top:14px}
-html[lang="th"] .p-hero h1{text-transform:none;line-height:1.15}
-.p-hero p.lead{max-width:560px;margin:22px auto 0;color:var(--muted);font-size:20px}
-.products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;padding:0 var(--gutter) 120px}
-.product{background:var(--card);border-radius:28px;overflow:hidden;display:flex;flex-direction:column}
-.product .ph{position:relative;aspect-ratio:4/5;overflow:hidden}
-.product .ph img{width:100%;height:100%;object-fit:cover;filter:brightness(.82) saturate(.95)}
-.product .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,var(--card))}
-.product .body{padding:8px 32px 40px;margin-top:-36px;position:relative;z-index:2}
-.product .eyebrow{display:flex;justify-content:space-between}
-.product h2{font:700 clamp(26px,2.6vw,38px)/1.08 var(--font-head);text-transform:uppercase;color:var(--gold-soft);margin:14px 0 14px}
-html[lang="th"] .product h2{text-transform:none;line-height:1.2}
-.product p.d{color:var(--muted);font-size:17px}
-@media(max-width:980px){.products{grid-template-columns:1fr;max-width:560px;margin:0 auto}}
+/* Order page: single column, large type for older readers */
+.order{max-width:720px;margin:0 auto;padding:120px 20px 140px;font-size:20px}
+.order [hidden],.orderbar[hidden]{display:none}
+.o-head{text-align:center}
+.order h1{font:700 clamp(36px,8vw,60px)/1.1 var(--font-head);text-transform:uppercase;margin:12px 0 16px}
+.how{list-style:none;padding:0;display:grid;gap:10px;margin:28px 0 20px;counter-reset:s}
+.how li{counter-increment:s;background:var(--card);border-radius:14px;padding:14px 18px;text-align:left}
+.how li::before{content:counter(s);color:var(--gold-soft);font-weight:700;margin-right:14px}
+.order .date{color:var(--gold-soft);font-weight:500}
+.order .area,.order .hint{color:var(--muted);font-size:18px}
+.o-sec{margin-top:64px;scroll-margin-top:90px}
+.order h2{font:700 clamp(28px,6vw,40px)/1.15 var(--font-head);text-transform:uppercase;color:var(--gold-soft);margin:32px 0 14px}
+html[lang="th"] .order h1,html[lang="th"] .order h2{text-transform:none;line-height:1.3}
+.o-img{width:100%;height:220px;object-fit:cover;border-radius:18px;margin-bottom:8px}
+.o-item{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;border-top:1px solid var(--line)}
+.order h3{font:700 22px/1.35 var(--font-head)}
+.o-item p{color:var(--muted);font-size:18px}
+.o-item b{color:var(--gold-soft)}
+.o-item.slim{padding:12px 0}.o-item.slim h3{font-weight:400}
+.level{margin-top:28px}
+.level>h3{color:var(--gold-soft);display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px}
+.dots{display:flex;gap:6px}.dots i{width:14px;height:14px;border-radius:50%;border:2px solid var(--gold-soft)}.dots i.on{background:var(--gold-soft)}
+.flavor{border-top:1px solid var(--line);padding:16px 0}
+.flavor .code{color:var(--muted);font-size:16px;margin-right:10px}
+.flavor small{display:block;color:var(--muted);font-size:17px}
+.pair{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px}.pair .step{flex:1 1 240px;justify-content:flex-end}
+.step{display:flex;align-items:center;gap:6px;flex:none}
+.step .cap{margin-right:auto;font-size:18px;color:var(--muted)}
+.step button{width:48px;height:48px;border-radius:50%;border:2px solid var(--gold);background:none;color:var(--text);font-size:26px;line-height:1;cursor:pointer;touch-action:manipulation}
+.step output{min-width:32px;text-align:center;font-weight:500}
+.field{display:block;margin:16px 0;font-size:19px}
+.field input,.field textarea,.field select,#fallback{display:block;width:100%;margin-top:8px;padding:14px;font:400 19px var(--font-body);color:var(--text);background:var(--card);border:1px solid var(--gold);border-radius:12px}
+.check{display:flex;gap:14px;align-items:center;margin:20px 0;min-height:48px}.check input{width:26px;height:26px;accent-color:var(--gold)}
+.summary{list-style:none;padding:0;margin-bottom:20px}
+.summary li{display:flex;justify-content:space-between;gap:16px;padding:8px 0}
+.summary .sub{border-top:1px solid var(--line);margin-top:8px}
+.summary .total{font-weight:700;font-size:24px;color:var(--gold-soft)}
+.status{color:#ffb4a2;margin:12px 0}
+.btn.big{width:100%;min-height:60px;border:0;cursor:pointer;font:700 20px var(--font-head);margin-top:8px}
+.order .btn{border:0;cursor:pointer}
+.alt{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}
+.ghost{flex:1 1 220px;text-align:center;min-height:52px;padding:12px;border:2px solid var(--gold);border-radius:999px;background:none;color:var(--text);font:400 18px var(--font-body);cursor:pointer}
+.orderbar{position:fixed;inset:auto 0 0 0;z-index:40;display:flex;justify-content:center;align-items:center;gap:20px;padding:14px 16px calc(14px + env(safe-area-inset-bottom));background:var(--band);font-size:20px}
+body:has(.orderbar:not([hidden])) .foot{padding-bottom:130px}
 
 /* Footer */
 .foot{padding:80px var(--gutter) 40px;display:grid;grid-template-columns:auto 1fr 1fr;gap:56px 80px;align-items:start}
-.foot .logo img{height:150px;width:auto}
+.foot .logo img{height:75px;width:auto}
 .foot h4{font:700 15px/1 var(--font-head);letter-spacing:.14em;text-transform:uppercase;margin-bottom:18px;color:var(--gold-soft)}
 .foot ul{list-style:none;padding:0;display:grid;gap:10px}
 .foot a:hover{color:var(--gold-soft)}

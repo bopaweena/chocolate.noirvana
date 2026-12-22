@@ -2,8 +2,8 @@
 const T = {
   en: {
     "nav.chapters":"Process","nav.products":"Products","nav.story":"Our Story","nav.contact":"Follow",
-    "hero.title":"Life well lived",
-    "hero.sub":"Small-batch dark chocolate, made slowly from bean to bar.",
+    "hero.title":"Life well lived with Noirvana Craft Chocolate",
+    "hero.sub":"Experience dark chocolate exactly as nature intended—100% free of added sugar and chemicals, sweetness only from dried fruits. Crafted in small batches to preserve cellular longevity and pure joy.",
     "hero.cta":"See our products",
     "ch.eyebrow":"The Process","ch.title":"From bean to bar",
     "ch.intro":"Four steps, each done by hand and with patience. This is how a Noirvana bar comes to be.",
@@ -73,8 +73,8 @@ const T = {
   },
   th: {
     "nav.chapters":"กระบวนการ","nav.products":"ผลิตภัณฑ์","nav.story":"เรื่องของเรา","nav.contact":"ติดตาม",
-    "hero.title":"ใช้ชีวิตให้งดงาม",
-    "hero.sub":"ดาร์กช็อกโกแลตแบบล็อตเล็ก ทำช้า ๆ ตั้งแต่เมล็ดจนเป็นแท่ง",
+    "hero.title":"ใช้ชีวิตให้งดงาม ไป⁠กับ Noirvana Craft Chocolate",
+    "hero.sub":"สัมผัสดาร์กช็อกโกแลตอย่างที่ธรรมชาติตั้งใจ ไม่เติมน้ำตาลและสารเคมี 100% หวานจากผลไม้อบแห้งเท่านั้น ทำทีละน้อยเพื่อคงคุณค่าต่ออายุยืนของเซลล์และความสุขอันบริสุทธิ์",
     "hero.cta":"ดูผลิตภัณฑ์ของเรา",
     "ch.eyebrow":"กระบวนการ","ch.title":"จากเมล็ดสู่แท่งช็อกโกแลต",
     "ch.intro":"สี่ขั้นตอน ทำด้วยมือและความอดทนในทุกขั้น นี่คือที่มาของช็อกโกแลต Noirvana หนึ่งแท่ง",

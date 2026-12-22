@@ -1,14 +1,92 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en" data-title-en="Noirvana — Life well lived" data-title-th="Noirvana — ใช้ชีวิตให้งดงาม">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Noirvana — Life well lived</title>
-<meta property="og:title" content="Noirvana — Life well lived">
-<meta property="og:image" content="https://chocolate.noirvana.cc/chocolate/assets/img/bars.jpg">
-<meta http-equiv="refresh" content="0; url=chocolate/">
-<link rel="canonical" href="https://chocolate.noirvana.cc/chocolate/">
-<style>body{margin:0;background:#0f0907;color:#c9a877;font:18px sans-serif;display:grid;place-items:center;min-height:100vh}a{color:inherit}</style>
+<meta name="description" content="Small-batch dark chocolate, made slowly from bean to bar.">
+<meta name="theme-color" content="#0F0907">
+<meta property="og:title" content="Noirvana — Life well lived"><meta property="og:description" content="Small-batch dark chocolate, made slowly from bean to bar."><meta property="og:image" content="https://chocolate.noirvana.cc/assets/img/bars.jpg">
+<link rel="icon" href="assets/logo/mark-gold.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500&family=Outfit:wght@400;700&family=Noto+Sans+Thai:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css?v=88">
 </head>
-<body><a href="chocolate/">Noirvana</a></body>
-</html>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <a class="logo" href="index.html" aria-label="Noirvana home"><img src="assets/logo/mark-gold.png" alt="Noirvana"></a>
+  <nav class="nav" aria-label="Main">
+    <div class="links" id="menu">
+      <a href="shop.html" data-i18n="nav.shop">Shop</a>
+      <a href="index.html#process" data-i18n="nav.chapters">Process</a>
+      <a href="index.html#story" data-i18n="nav.story">Our Story</a>
+      <div class="lang" role="group" aria-label="Language"><button data-l="en" aria-pressed="true">EN</button><button data-l="th" aria-pressed="false">TH</button></div>
+    </div>
+    <button type="button" class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+  </nav>
+</header>
+<main id="main">
+<section class="hero">
+  <img class="hero-bg" src="assets/img/hero-box.jpg?v=3" alt="" fetchpriority="high">
+  <div>
+  <h1 data-i18n="hero.title">The taste of
+a life well lived</h1>
+  <p data-i18n="hero.sub">Experience dark chocolate as nature intended. Sweetness only from dried fruits. Crafted in small batches weekly.</p></div>
+</section>
+<section class="showcase">
+  <div class="section-title reveal"><p class="eyebrow" data-i18n="shop.eyebrow">Our shop</p><h2 data-i18n="shop.title">Made to be shared</h2><p data-i18n="shop.intro">Gift boxes, chocolate bars and ceremonial cacao. Order by Friday for Sunday delivery in Bangkok and nearby.</p></div>
+  <div class="shots">
+    <button type="button" class="shots-nav" data-slide="-1" aria-label="Previous photos">‹</button>
+    <ul class="shots-track">
+      <li><button type="button" data-shot="assets/img/signature.jpg"><img src="assets/img/signature.jpg" alt="Signature Collection"></button></li>
+      <li><button type="button" data-shot="assets/img/journey-box.jpg"><img src="assets/img/journey-box.jpg" alt="Taste Journey box"></button></li>
+      <li><button type="button" data-shot="assets/img/cacao-can.jpg"><img src="assets/img/cacao-can.jpg" alt="Ceremonial cacao tin"></button></li>
+      <li><button type="button" data-shot="assets/img/cacao-pack.jpg"><img src="assets/img/cacao-pack.jpg" alt="Ceremonial cacao packets"></button></li>
+      <li><button type="button" data-shot="assets/img/pieces.jpg"><img src="assets/img/pieces.jpg" alt="Chocolate pieces"></button></li>
+      <li><button type="button" data-shot="assets/img/bars.jpg"><img src="assets/img/bars.jpg" alt="Chocolate bars"></button></li>
+      <li><button type="button" data-shot="assets/img/cross-section.jpg"><img src="assets/img/cross-section.jpg" alt="Chocolate cross-sections"></button></li>
+    </ul>
+    <button type="button" class="shots-nav" data-slide="1" aria-label="Next photos">›</button>
+  </div>
+  <a class="btn" href="shop.html"><span class="label" data-i18n="hero.cta">Shop now</span><span class="arrow" aria-hidden="true">→</span></a>
+</section>
+<section id="process">
+  <div class="section-title reveal"><p class="eyebrow" data-i18n="ch.eyebrow">The Process</p><h2 data-i18n="ch.title">From bean to bar</h2><p data-i18n="ch.intro">Four steps, each done by hand and with patience. This is how a Noirvana bar comes to be.</p></div>
+  <div class="p-step">
+    <div class="p-media" data-parallax><img src="assets/img/process-sourcing.jpg" alt="Cacao beans drying on bamboo trays" style="object-position:50% 0%" loading="lazy"></div>
+    <div class="p-text reveal"><span class="num">01</span><h3 data-i18n="c1.t">Bean sourcing</h3><p data-i18n="c1.d">We choose cacao for its flavour first: fruit, flower, nut. Every lot is tasted before it is bought.</p></div>
+  </div>
+  <div class="p-step">
+    <div class="p-media" data-parallax><img src="assets/img/process-roast.jpg" alt="Trays of cacao beans in a workshop" style="object-position:50% 50%" loading="lazy"></div>
+    <div class="p-text reveal"><span class="num">02</span><h3 data-i18n="c2.t">Roast & Winnow</h3><p data-i18n="c2.d">Gentle heat brings out the character of each bean. Winnowing then removes the husk, leaving pure nibs.</p></div>
+  </div>
+  <div class="p-step">
+    <div class="p-media" data-parallax><img src="assets/img/process-grind.jpg" alt="Smooth melted chocolate poured from a ladle" style="object-position:50% 40%" loading="lazy"></div>
+    <div class="p-text reveal"><span class="num">03</span><h3 data-i18n="c3.t">Grind & Conch</h3><p data-i18n="c3.d">Nibs are ground into liquor and conched for hours until the texture turns silky and the flavour rounds out.</p></div>
+  </div>
+  <div class="p-step">
+    <div class="p-media" data-parallax><img src="assets/img/story-tempering.jpg" alt="Hands tempering melted chocolate on a counter" style="object-position:55% 50%" loading="lazy"></div>
+    <div class="p-text reveal"><span class="num">04</span><h3 data-i18n="c4.t">Temper & Mold</h3><p data-i18n="c4.d">Careful heating and cooling gives the chocolate its snap and shine, before it is poured into the mold.</p></div>
+  </div>
+</section>
+<section class="story" id="story">
+  <img src="assets/img/story-chocolate.jpg" style="object-position:50% 78%" alt="Placeholder photo: tempering melted chocolate on a table" loading="lazy">
+  <div class="inner reveal"><p class="eyebrow" data-i18n="story.eyebrow">Our story</p>
+  <h2 data-i18n="story.title">A home kitchen, and a lot of patient experiments</h2>
+  <p data-i18n="story.text">Noirvana started as her way of sharing it with our family first — and now, with yours.</p>
+  <a class="btn" href="story.html"><span class="label" data-i18n="story.cta">Read our story</span><span class="arrow" aria-hidden="true">→</span></a></div>
+</section>
+</main>
+<dialog id="shot" aria-label="Enlarged photo"><button type="button" id="shotClose" aria-label="Close">×</button><img id="shotImg" alt=""></dialog>
+<footer class="foot" id="contact">
+  <a class="logo" href="index.html" aria-label="Noirvana home"><img src="assets/logo/logo-gold.png" alt="Noirvana"></a>
+  <nav aria-label="Footer"><span class="label" data-i18n="foot.explore">Explore</span><a href="shop.html" data-i18n="nav.shop">Shop</a><a href="index.html#process" data-i18n="nav.chapters">Process</a><a href="index.html#story" data-i18n="nav.story">Our Story</a></nav>
+  <div class="follow">
+    <span class="label" data-i18n="foot.follow">Follow us</span>
+    <div class="icons"><a class="social" href="https://www.instagram.com/noirvana.cc" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2ZM12 6.8a5.2 5.2 0 1 0 0 10.4 5.2 5.2 0 0 0 0-10.4Zm0 2.2a3 3 0 1 1 0 6 3 3 0 0 1 0-6Zm5.6-4.1a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8Z"/></svg></a><a class="social" href="https://www.facebook.com/noirvana.cc" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-1.6 19.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.800-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.600.8-1.600 1.600V12h2.800l-.4 2.9h-2.3v7A10 10 0 0 0 12 2Z"/></svg></a></div>
+    <span class="label" data-i18n="foot.contact">Contact us</span>
+    <div class="icons"><a class="social" href="https://line.me/R/ti/p/%40028lpadi" target="_blank" rel="noopener" aria-label="LINE OA"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.2 3 1.500 6.700 1.500 11.300c0 4.100 3.700 7.500 8.700 8.200.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.6s5.900-3.500 8.100-6c1.500-1.600 2.500-3.300 2.500-5.200C22.500 6.700 17.800 3 12 3Z"/><path fill="none" stroke="var(--bg)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M5.6 9v4.4h1.900M9.3 9v4.4M11.3 13.400V9l2.800 4.400V9M18.2 9h-2.100v4.4h2.100M16.1 11.200h1.800"/></svg></a></div>
+  </div>
+  <div class="small"><span>© 2026 Noirvana. <span data-i18n="foot.rights">All rights reserved.</span></span></div>
+</footer>
+<script src="assets/js/main.js?v=88"></script>
+</body></html>

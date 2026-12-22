@@ -1,7 +1,7 @@
 /* Noirvana — EN/TH switcher + reveal-on-scroll. All copy is draft: edit here. */
 const T = {
   en: {
-    "nav.chapters":"The Process","nav.products":"Products","nav.story":"Our Story","nav.contact":"Follow",
+    "nav.chapters":"Process","nav.products":"Products","nav.story":"Our Story","nav.contact":"Follow",
     "hero.title":"Life well lived",
     "hero.sub":"Small-batch dark chocolate, made slowly from bean to bar.",
     "hero.cta":"See our products",
@@ -13,8 +13,45 @@ const T = {
     "c3.t":"Grind & Conch","c3.d":"Nibs are ground into liquor and conched for hours until the texture turns silky and the flavour rounds out.",
     "c4.t":"Temper & Mold","c4.d":"Careful heating and cooling gives the chocolate its snap and shine, before it is poured into the mold.",
     "story.eyebrow":"Our story","story.title":"A home kitchen, and a lot of patient experiments",
-    "story.text":"Noirvana began at a kitchen counter, with one question: what if chocolate could taste like a life well lived? Batch after batch, we kept learning.",
+    "story.text":"Noirvana started as her way of sharing it with our family first — and now, with yours.",
     "story.cta":"Read our story",
+    "pp.title":"Our products",
+    "pp.dc":"Dark chocolate",
+    "pp.dcD":"100% bean-to-bar craft chocolate. No additives. Natural sweetness from dried fruits.",
+    "pp.bar":"Chocolate bars",
+    "pp.barD":"One flavor per bar, 50g",
+    "pp.barP":"฿250",
+    "pp.box":"Chocolate boxes",
+    "pp.box1":"One flavor, 6 pieces · ฿330",
+    "pp.box2":"Top Picks, 6 pieces · ฿350",
+    "pp.box3":"Taste Journey, all 12 flavors · ฿700",
+    "pp.flavors":"Choose from 12 flavors",
+    "pp.l1":"Sweet & easy",
+    "pp.l2":"Fruity & balanced",
+    "pp.l3":"Dark & intense",
+    "pp.cc":"Ceremonial cacao",
+    "pp.ccD":"Unalkalized premium raw cacao for drinking.",
+    "pp.pk":"Cacao packets",
+    "pp.pkD":"5 packets, 50g",
+    "pp.pk1":"Noir, 100% pure dark · ฿250",
+    "pp.pk2":"Variety, 5 flavors · ฿200",
+    "pp.can":"Cacao tin cans",
+    "pp.canD":"100g",
+    "pp.can1":"Noir, 100% pure dark · ฿450",
+    "pp.can2":"Flavored · ฿350",
+    "pp.can3":"Spice, Cinnamon, Strawberry or Coconut Milk",
+    "pp.soon":"Photo coming soon",
+    "pp.pre":"Ready to order?",
+    "pp.preD":"Order by Friday midnight for Sunday delivery in Bangkok and nearby.",
+    "pp.preCta":"Pre-order now",
+    "story.page":"My mother's journey",
+    "story.p1":"For most of her life, my mother's work was about how people looked. Trained in Paris, she spent decades in luxury fashion design — dressing people so they'd feel confident, feel beautiful, feel good in the way clothes can make someone feel good. It was a career built entirely around the outside.",
+    "story.p2":"Then came the years we all stayed home. Like a lot of families, ours got cautious — about what we touched, what we breathed, what we ate. My mother, who had spent her life perfecting how people appeared, found herself instead in the kitchen more, asking a very different question: not how do I look good, but how do I actually feel good — not for a photograph, but in her own body.",
+    "story.p3":"She'd grown cautious about everything that could make her age less gracefully — the food that determines how a heart holds up, how blood sugar behaves, how much energy a body has to give on an ordinary Tuesday. She taught herself the biology she'd never needed before: how the body actually converts food into energy, what a macronutrient really does once it's inside you, the difference between fats that work against a body and fats it actually needs, why cholesterol is something to understand rather than simply fear, and how something as simple as refined sugar can throw the body's whole internal balance off course. She learned to read ingredient labels the way she used to read fabric. She cut sugar entirely. She learned what real food — unprocessed, unaltered, nothing hidden inside it — does for a body that's been asking for that for years.",
+    "story.p4":"Somewhere in that kitchen, something shifted that went beyond nutrition. She started to understand the body not as something to dress up, but as something to listen to — sunlight, movement, rest, and real food all working together to let it do what it already knows how to do. It felt, she says, like waking up to something that had been there all along.",
+    "story.p5":"She didn't want to keep that discovery to herself. Noirvana started as her way of sharing it with our family first — and now, with yours.",
+    "story.quote":"\"Dark chocolate, done right — alongside movement, sunlight, sleep, and real food — I believe it helps. Whether that's true, you'll have to prove it to yourself.\"",
+    "story.by":"— Duangta",
     "foot.follow":"Follow us","foot.explore":"Explore","foot.rights":"All rights reserved.",
     "d.prev":"Previous","d.next":"Next","d.all":"All chapters","d.back":"Back to the process",
     "c1.p":"Great chocolate starts long before the kitchen. We look for cacao that tastes of something, and we buy it with care.",
@@ -32,8 +69,7 @@ const T = {
     "c4.p":"Tempering sets the chocolate's crystals so the bar snaps cleanly and shines. Then it is poured and left to rest.",
     "c4.a1.h":"The right temperature","c4.a1.p":"Melted, cooled and gently rewarmed, the chocolate is brought to a precise working temperature.",
     "c4.a2.h":"Into the mold","c4.a2.p":"Chocolate is poured, tapped free of air bubbles, and filled with fruit and nuts where the recipe calls for it.",
-    "c4.a3.h":"Rest and wrap","c4.a3.p":"Bars set slowly, are released, and wrapped by hand.",
-    "story.p1":"This page is a placeholder. Tell the real story here: who started Noirvana, the first batch, what went wrong, what you learned."
+    "c4.a3.h":"Rest and wrap","c4.a3.p":"Bars set slowly, are released, and wrapped by hand."
   },
   th: {
     "nav.chapters":"กระบวนการ","nav.products":"ผลิตภัณฑ์","nav.story":"เรื่องของเรา","nav.contact":"ติดตาม",
@@ -48,8 +84,45 @@ const T = {
     "c3.t":"บดและคอนช์","c3.d":"นิบถูกบดเป็นเนื้อโกโก้ แล้วคอนช์นานหลายชั่วโมงจนเนื้อสัมผัสนุ่มลื่นและรสชาติกลมกล่อม",
     "c4.t":"เทมเปอร์และหล่อแบบ","c4.d":"การควบคุมอุณหภูมิอย่างพิถีพิถันทำให้ช็อกโกแลตหักได้เสียงกรอบและเป็นมันเงา ก่อนเทลงแม่พิมพ์",
     "story.eyebrow":"เรื่องของเรา","story.title":"จากครัวที่บ้าน และการทดลองอย่างอดทน",
-    "story.text":"Noirvana เริ่มต้นจากเคาน์เตอร์ครัวและคำถามเดียวว่า ถ้าช็อกโกแลตมีรสชาติของชีวิตที่ใช้อย่างงดงามจะเป็นอย่างไร เราทำและเรียนรู้ไปทีละล็อต",
+    "story.text":"Noirvana เริ่มต้นจากความตั้งใจที่จะแบ่งปันสิ่งนี้กับครอบครัวของเราก่อน และตอนนี้ กับครอบครัวของคุณ",
     "story.cta":"อ่านเรื่องราวของเรา",
+    "pp.title":"ผลิตภัณฑ์ของเรา",
+    "pp.dc":"ดาร์กช็อกโกแลต",
+    "pp.dcD":"ดาร์คช็อกโกแลตแฮนด์คราฟต์ 100% ไร้น้ำตาลทราย ความหวานธรรมชาติจากผลไม้",
+    "pp.bar":"ช็อกโกแลตบาร์",
+    "pp.barD":"บาร์ละหนึ่งรสชาติ 50g",
+    "pp.barP":"฿250",
+    "pp.box":"ช็อกโกแลตกล่อง",
+    "pp.box1":"รสเดียว 6 ชิ้น · ฿330",
+    "pp.box2":"กล่องรวมรสยอดนิยม 6 ชิ้น · ฿350",
+    "pp.box3":"กล่องการเดินทางของรสชาติ ครบ 12 รส · ฿700",
+    "pp.flavors":"เลือกได้ 12 รสชาติ",
+    "pp.l1":"ทานง่าย หวานฉ่ำ",
+    "pp.l2":"เปรี้ยวอมหวานนุ่มนวล",
+    "pp.l3":"เข้มข้น",
+    "pp.cc":"เซเรโมเนียลคาเคา",
+    "pp.ccD":"โกโก้ดิบบริสุทธิ์สำหรับชงดื่ม ชนิดไม่ผ่านกระบวนการสกัดด่าง",
+    "pp.pk":"คาเคาแบบซองพกพา",
+    "pp.pkD":"5 ซอง 50g",
+    "pp.pk1":"Noir ดาร์ก 100% · ฿250",
+    "pp.pk2":"รวม 5 รส · ฿200",
+    "pp.can":"คาเคาแบบกระป๋องเหล็ก",
+    "pp.canD":"100g",
+    "pp.can1":"Noir ดาร์ก 100% · ฿450",
+    "pp.can2":"แต่งรส · ฿350",
+    "pp.can3":"เครื่องเทศ อบเชย สตรอว์เบอร์รี หรือกะทิ",
+    "pp.soon":"รูปภาพเร็ว ๆ นี้",
+    "pp.pre":"พร้อมสั่งแล้วใช่ไหม",
+    "pp.preD":"สั่งภายในวันศุกร์เที่ยงคืน จัดส่งวันอาทิตย์ ในกรุงเทพฯ และปริมณฑล",
+    "pp.preCta":"สั่งพรีออเดอร์",
+    "story.page":"เส้นทางของคุณแม่",
+    "story.p1":"เกือบตลอดชีวิตของคุณแม่ งานของเธอคือการทำให้คนอื่นดูดีจากภายนอก เธอเรียนจบด้านการออกแบบเสื้อผ้าจากปารีส และใช้เวลาหลายสิบปีในวงการแฟชั่นระดับหรู ออกแบบเสื้อผ้าเพื่อให้ผู้คนรู้สึกมั่นใจ รู้สึกสวยงาม รู้สึก \"ดี\" ในแบบที่เสื้อผ้าดีๆ จะทำให้ใครสักคนรู้สึกได้ นั่นคืออาชีพที่สร้างขึ้นจากภายนอกทั้งหมด",
+    "story.p2":"แล้วก็มาถึงช่วงเวลาที่พวกเราทุกคนต้องอยู่บ้าน เหมือนหลายๆ ครอบครัว เราเริ่มระมัดระวังมากขึ้น — กับสิ่งที่เราสัมผัส สิ่งที่เราหายใจ และสิ่งที่เรากิน คุณแม่ผู้ใช้ชีวิตทั้งชีวิตเพื่อทำให้คนอื่นดูดีจากภายนอก กลับพบว่าตัวเองอยู่ในครัวมากขึ้น พร้อมกับคำถามที่ต่างออกไปโดยสิ้นเชิง ไม่ใช่ทำอย่างไรให้ดูดี แต่ทำอย่างไรให้รู้สึกดีจริงๆ — ไม่ใช่เพื่อภาพถ่าย แต่เพื่อร่างกายของเธอเอง",
+    "story.p3":"เธอเริ่มระมัดระวังกับทุกสิ่งที่อาจทำให้ร่างกายเสื่อมถอยเร็วกว่าที่ควร — อาหารที่ส่งผลต่อสุขภาพหัวใจ ระดับน้ำตาลในเลือด และพลังงานที่ใช้ในแต่ละวัน เธอเรียนรู้ชีววิทยาที่ไม่เคยต้องรู้มาก่อน — ร่างกายเปลี่ยนอาหารเป็นพลังงานได้อย่างไร สารอาหารแต่ละชนิดทำงานอย่างไรเมื่อเข้าสู่ร่างกาย ความแตกต่างระหว่างไขมันที่เป็นโทษต่อร่างกายกับไขมันที่ร่างกายต้องการจริงๆ เหตุใดคอเลสเตอรอลจึงเป็นสิ่งที่ควรทำความเข้าใจ มากกว่าจะกลัวไปเสียทั้งหมด และน้ำตาลทรายขัดสีเพียงเล็กน้อยสามารถทำลายสมดุลภายในร่างกายได้อย่างไร เธอเรียนรู้ที่จะอ่านฉลากส่วนผสมเหมือนที่เคยอ่านเนื้อผ้า เธอเลิกกินน้ำตาลโดยสิ้นเชิง และเรียนรู้ว่าอาหารแท้ๆ — ที่ไม่ผ่านการแปรรูป ไม่ถูกปรุงแต่ง ไม่มีสิ่งใดซ่อนอยู่ภายใน — ให้อะไรกับร่างกายที่รอคอยสิ่งนี้มานาน",
+    "story.p4":"ที่ไหนสักแห่งในครัวนั้น มีบางสิ่งเปลี่ยนไปเกินกว่าเรื่องโภชนาการ เธอเริ่มเข้าใจร่างกายไม่ใช่ในฐานะสิ่งที่ต้องตกแต่ง แต่เป็นสิ่งที่ต้องรับฟัง — แสงแดด การเคลื่อนไหว การพักผ่อน และอาหารแท้ๆ ทำงานร่วมกันเพื่อให้ร่างกายทำสิ่งที่มันรู้อยู่แล้วว่าต้องทำ เธอบอกว่ามันเหมือนการตื่นขึ้นมาพบกับบางสิ่งที่อยู่ตรงนั้นมาตลอด",
+    "story.p5":"เธอไม่อยากเก็บการค้นพบนี้ไว้คนเดียว Noirvana เริ่มต้นจากความตั้งใจที่จะแบ่งปันสิ่งนี้กับครอบครัวของเราก่อน และตอนนี้ กับครอบครัวของคุณ",
+    "story.quote":"\"ดาร์กช็อกโกแลตแท้ๆ ในปริมาณที่พอดี ร่วมกับการออกกำลังกาย รับแสงแดด นอนหลับให้เพียงพอ และเลือกทานอาหารที่มีประโยชน์ ตาเชื่อว่าช่วยได้จริงนะคะ ส่วนจะจริงหรือไม่อย่างไร คงต้องรอพิสูจน์ด้วยตัวเองนะคะ\"",
+    "story.by":"— ตา",
     "foot.follow":"ติดตามเรา","foot.explore":"สำรวจ","foot.rights":"สงวนลิขสิทธิ์",
     "d.prev":"ก่อนหน้า","d.next":"ถัดไป","d.all":"ทุกบท","d.back":"กลับไปหน้ากระบวนการ",
     "c1.p":"ช็อกโกแลตที่ดีเริ่มต้นนานก่อนเข้าครัว เราหาโกโก้ที่มีรสชาติชัดเจน และเลือกซื้ออย่างใส่ใจ",
@@ -67,8 +140,7 @@ const T = {
     "c4.p":"การเทมเปอร์จัดผลึกของช็อกโกแลตให้เรียงตัว ทำให้หักได้เสียงกรอบและเงางาม จากนั้นเทลงแม่พิมพ์แล้วพักให้เซ็ตตัว",
     "c4.a1.h":"อุณหภูมิที่ใช่","c4.a1.p":"ละลาย ลดอุณหภูมิ แล้วอุ่นเบา ๆ จนถึงอุณหภูมิทำงานที่แม่นยำ",
     "c4.a2.h":"เทลงแม่พิมพ์","c4.a2.p":"เทช็อกโกแลต เคาะไล่ฟองอากาศ และใส่ผลไม้หรือถั่วตามสูตร",
-    "c4.a3.h":"พักและห่อ","c4.a3.p":"แท่งช็อกโกแลตเซ็ตตัวช้า ๆ ถอดจากแม่พิมพ์ แล้วห่อด้วยมือ",
-    "story.p1":"หน้านี้เป็นข้อความตัวอย่าง ใส่เรื่องจริงที่นี่ ใครเริ่ม Noirvana ล็อตแรกเป็นอย่างไร พลาดอะไร และเรียนรู้อะไร"
+    "c4.a3.h":"พักและห่อ","c4.a3.p":"แท่งช็อกโกแลตเซ็ตตัวช้า ๆ ถอดจากแม่พิมพ์ แล้วห่อด้วยมือ"
   }
 };
 
@@ -86,3 +158,16 @@ setLang(initial);
 
 const io = "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }), {threshold:.15}) : null;
 document.querySelectorAll(".reveal").forEach(el => io ? io.observe(el) : el.classList.add("in"));
+
+// parallax: images drift slower than the page
+const layers = [...document.querySelectorAll("[data-parallax]")];
+if(layers.length && !matchMedia("(prefers-reduced-motion: reduce)").matches){
+  let queued = false;
+  const move = () => { queued = false; layers.forEach(el => {
+    const r = el.getBoundingClientRect(); if(r.bottom < 0 || r.top > innerHeight) return;
+    const p = Math.max(-1, Math.min(1, (r.top + r.height/2 - innerHeight/2) / ((innerHeight + r.height)/2)));
+    el.firstElementChild.style.transform = `translate3d(0,${(-p * r.height * .17).toFixed(1)}px,0)`;
+  }); };
+  const queue = () => { if(!queued){ queued = true; requestAnimationFrame(move); } };
+  addEventListener("scroll", queue, {passive:true}); addEventListener("resize", queue); move();
+}

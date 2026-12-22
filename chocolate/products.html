@@ -1,58 +1,51 @@
 <!DOCTYPE html>
-<html lang="en" data-title-en="Order — Noirvana" data-title-th="สั่งซื้อ — Noirvana">
+<html lang="en" data-title-en="Our products — Noirvana" data-title-th="ผลิตภัณฑ์ของเรา — Noirvana">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Order — Noirvana</title>
-<meta name="description" content="Pre-order Noirvana dark chocolate and ceremonial cacao. Order by Friday, delivered Sunday in Bangkok and nearby.">
+<title>Our products — Noirvana</title>
+<meta name="description" content="Noirvana dark chocolate bars and boxes, and ceremonial cacao packets and tins.">
 <meta name="theme-color" content="#0F0907">
-<meta property="og:title" content="Order — Noirvana"><meta property="og:description" content="Pre-order Noirvana dark chocolate and ceremonial cacao. Order by Friday, delivered Sunday in Bangkok and nearby."><meta property="og:image" content="https://noirvana.cc/chocolate/assets/img/bars.jpg">
+<meta property="og:title" content="Our products — Noirvana"><meta property="og:description" content="Noirvana dark chocolate bars and boxes, and ceremonial cacao packets and tins."><meta property="og:image" content="https://noirvana.cc/chocolate/assets/img/bars.jpg">
 <link rel="icon" href="assets/logo/mark-gold.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500&family=Outfit:wght@400;700&family=Noto+Sans+Thai:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/style.css?v=13">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head">
   <a class="logo" href="index.html" aria-label="Noirvana home"><img src="assets/logo/mark-gold.png" alt="Noirvana"></a>
   <nav class="nav" aria-label="Main">
-    <a href="index.html#process" data-i18n="nav.chapters">The Process</a>
     <a href="products.html" data-i18n="nav.products">Products</a>
+    <a href="index.html#process" data-i18n="nav.chapters">Process</a>
     <a href="index.html#story" data-i18n="nav.story">Our Story</a>
-    <a href="#contact" data-i18n="nav.contact">Follow</a>
     <div class="lang keep" role="group" aria-label="Language"><button data-l="en" aria-pressed="true">EN</button><button data-l="th" aria-pressed="false">TH</button></div>
   </nav>
 </header>
-<main id="main" class="order">
-<section class="o-head"><p class="eyebrow" data-o="eyebrow">Pre-order</p><h1 data-o="title">Order our chocolate</h1><p data-o="lead">Choose what you like, then send your order to us on LINE.</p>
-  <ol class="how"><li data-o="s1">Order by Friday midnight</li><li data-o="s2">We make it on Saturday</li><li data-o="s3">Delivered on Sunday</li></ol>
-  <p class="date" id="date"></p><p class="area" data-o="area">Bangkok and nearby only. Motorbike delivery ฿100.</p>
-  <noscript><p>Please message us on LINE to order.</p></noscript></section>
-<section class="o-sec"><h2 data-o="sets">Gift box sets</h2><img class="o-img" src="assets/img/pieces.jpg" alt="Noirvana chocolate pieces with fruit and nuts"><div id="sets"></div></section>
-<section class="o-sec"><h2 data-o="single">Choose your flavor</h2><img class="o-img" src="assets/img/bars.jpg" alt="Noirvana chocolate bars and cacao beans"><p data-o="singleD"></p><p class="hint" data-o="scale"></p><div id="flavors"></div></section>
-<section class="o-sec"><h2 data-o="cacao">Ceremonial cacao</h2><p data-o="cacaoD"></p><div id="cacao"></div></section>
-<section class="o-sec" id="checkout"><h2 data-o="details">Delivery details</h2>
-  <label class="field"><span data-o="name"></span><input id="name" autocomplete="name"></label>
-  <label class="field"><span data-o="phone"></span><input id="phone" type="tel" autocomplete="tel"></label>
-  <label class="check"><input type="checkbox" id="gift"><span data-o="gift"></span></label>
-  <div id="ownAddress"><label class="field"><span data-o="address"></span><textarea id="address" rows="3" autocomplete="street-address"></textarea></label></div>
-  <div id="giftFields" hidden><label class="field"><span data-o="rname"></span><input id="rname" ></label><label class="field"><span data-o="rphone"></span><input id="rphone" type="tel"></label><label class="field"><span data-o="raddress"></span><textarea id="raddress" rows="3" ></textarea></label><label class="field"><span data-o="note"></span><textarea id="note" rows="3" maxlength="200"></textarea></label></div>
-  <h2 data-o="summary">Your order</h2>
-  <ul id="summary" class="summary"></ul>
-  <p data-o="pay"></p>
-  <p id="status" class="status" role="status"></p>
-  <button type="button" class="btn big" id="send"><span data-o="send">Send order on LINE</span><span class="arrow" aria-hidden="true">→</span></button>
-  <p class="hint" data-o="help"></p>
-  <div class="alt"><button type="button" class="ghost" id="copy" data-o="copy">Copy order</button><a class="ghost" id="chat" target="_blank" rel="noopener" data-o="chat">Open our LINE chat</a></div>
-  <textarea id="fallback" rows="8" hidden readonly></textarea>
+<main id="main" class="shop">
+<header class="shop-head"><h1 data-i18n="pp.title">Our products</h1></header>
+<section class="shop-sec" id="chocolate"><h2 data-i18n="pp.dc">Dark chocolate</h2><p class="lead" data-i18n="pp.dcD">100% bean-to-bar craft chocolate. No additives. Natural sweetness from dried fruits.</p>
+  <div class="prods">
+  <article class="prod"><div class="prod-img"><img src="assets/img/bars.jpg" alt="Noirvana chocolate bars" style="object-position:50% 55%" loading="lazy"></div><h3 data-i18n="pp.bar">Chocolate bars</h3><p class="muted" data-i18n="pp.barD">One flavor per bar, 50g</p><p class="price" data-i18n="pp.barP">฿250</p></article>
+  <article class="prod"><div class="prod-img"><img src="assets/img/pieces.jpg" alt="Noirvana chocolate pieces with fruit and nuts" style="object-position:50% 55%" loading="lazy"></div><h3 data-i18n="pp.box">Chocolate boxes</h3><p data-i18n="pp.box1">One flavor, 6 pieces · ฿330</p><p data-i18n="pp.box2">Top Picks, 6 pieces · ฿350</p><p data-i18n="pp.box3">Taste Journey, all 12 flavors · ฿700</p></article>
+  </div>
+  <h3 class="flav-title" data-i18n="pp.flavors">Choose from 12 flavors</h3>
+  <div class="flav"><div><h4 data-i18n="pp.l1">Sweet & easy</h4><ul><li><span>12</span>Date &amp; Almond</li><li><span>11</span>Banana &amp; Almond</li><li><span>10</span>Mango &amp; Mung Bean</li><li><span>09</span>Longan &amp; Almond</li></ul></div><div><h4 data-i18n="pp.l2">Fruity & balanced</h4><ul><li><span>08</span>Peach &amp; Almond</li><li><span>07</span>Apricot &amp; Almond</li><li><span>06</span>Strawberry &amp; Almond</li><li><span>05</span>Cranberry &amp; Almond</li></ul></div><div><h4 data-i18n="pp.l3">Dark & intense</h4><ul><li><span>04</span>Blueberry &amp; Watermelon Seed</li><li><span>03</span>Fig &amp; Almond</li><li><span>02</span>Tamarind &amp; Almond</li><li><span>01</span>Noir (100% Pure Dark)</li></ul></div></div>
 </section>
-<div class="orderbar" id="bar" hidden><span id="barText"></span><button type="button" class="btn" id="review"><span data-o="review">Review order</span></button></div>
+<section class="shop-sec" id="cacao"><h2 data-i18n="pp.cc">Ceremonial cacao</h2><p class="lead" data-i18n="pp.ccD">Unalkalized premium raw cacao for drinking.</p>
+  <div class="prods">
+  <article class="prod"><div class="prod-img soon"><img src="assets/logo/mark-gold.png" alt=""><span data-i18n="pp.soon">Photo coming soon</span></div><h3 data-i18n="pp.pk">Cacao packets</h3><p class="muted" data-i18n="pp.pkD">5 packets, 50g</p><p data-i18n="pp.pk1">Noir, 100% pure dark · ฿250</p><p data-i18n="pp.pk2">Variety, 5 flavors · ฿200</p></article>
+  <article class="prod"><div class="prod-img soon"><img src="assets/logo/mark-gold.png" alt=""><span data-i18n="pp.soon">Photo coming soon</span></div><h3 data-i18n="pp.can">Cacao tin cans</h3><p class="muted" data-i18n="pp.canD">100g</p><p data-i18n="pp.can1">Noir, 100% pure dark · ฿450</p><p data-i18n="pp.can2">Flavored · ฿350</p><p class="muted" data-i18n="pp.can3">Spice, Cinnamon, Strawberry or Coconut Milk</p></article>
+  </div>
+</section>
+<section class="preorder"><h2 data-i18n="pp.pre">Ready to order?</h2><p data-i18n="pp.preD">Order by Friday midnight for Sunday delivery in Bangkok and nearby.</p>
+  <a class="btn" href="order.html"><span class="label" data-i18n="pp.preCta">Pre-order now</span><span class="arrow" aria-hidden="true">→</span></a>
+</section>
 </main>
 <footer class="foot" id="contact">
   <a class="logo" href="index.html" aria-label="Noirvana home"><img src="assets/logo/logo-gold.png" alt="Noirvana"></a>
-  <div><h4 data-i18n="foot.explore">Explore</h4><ul><li><a href="chapters/bean-sourcing.html" data-i18n="c1.t">Bean sourcing</a></li><li><a href="chapters/roast-winnow.html" data-i18n="c2.t">Roast & Winnow</a></li><li><a href="chapters/grind-conch.html" data-i18n="c3.t">Grind & Conch</a></li><li><a href="chapters/temper-mold.html" data-i18n="c4.t">Temper & Mold</a></li></ul></div>
-  <div><h4 data-i18n="foot.follow">Follow us</h4><ul><li><a href="https://www.instagram.com/noirvana.cc" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/noirvana.cc" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://line.me/R/ti/p/%40028lpadi" target="_blank" rel="noopener">LINE OA</a></li><li>noirvana.cc</li></ul></div>
+  <nav aria-label="Footer"><a href="products.html" data-i18n="nav.products">Products</a><a href="index.html#process" data-i18n="nav.chapters">Process</a><a href="index.html#story" data-i18n="nav.story">Our Story</a></nav>
+  <div class="follow"><span data-i18n="foot.follow">Follow us</span><a href="https://www.instagram.com/noirvana.cc" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/noirvana.cc" target="_blank" rel="noopener">Facebook</a><a href="https://line.me/R/ti/p/%40028lpadi" target="_blank" rel="noopener">LINE OA</a></div>
   <div class="small"><span>© 2026 Noirvana. <span data-i18n="foot.rights">All rights reserved.</span></span><span>Life well lived.</span></div>
 </footer>
-<script src="assets/js/main.js"></script>
-<script src="assets/js/order.js"></script>
+<script src="assets/js/main.js?v=13"></script>
 </body></html>

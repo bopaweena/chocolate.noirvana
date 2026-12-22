@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en" data-title-en="Order — Noirvana" data-title-th="สั่งซื้อ — Noirvana">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Order — Noirvana</title>
+<meta name="description" content="Pre-order Noirvana dark chocolate and ceremonial cacao. Order by Friday, delivered Sunday in Bangkok and nearby.">
+<meta name="theme-color" content="#0F0907">
+<meta property="og:title" content="Order — Noirvana"><meta property="og:description" content="Pre-order Noirvana dark chocolate and ceremonial cacao. Order by Friday, delivered Sunday in Bangkok and nearby."><meta property="og:image" content="https://noirvana.cc/chocolate/assets/img/bars.jpg">
+<link rel="icon" href="assets/logo/mark-gold.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500&family=Outfit:wght@400;700&family=Noto+Sans+Thai:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css?v=13">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <a class="logo" href="index.html" aria-label="Noirvana home"><img src="assets/logo/mark-gold.png" alt="Noirvana"></a>
+  <nav class="nav" aria-label="Main">
+    <a href="products.html" data-i18n="nav.products">Products</a>
+    <a href="index.html#process" data-i18n="nav.chapters">Process</a>
+    <a href="index.html#story" data-i18n="nav.story">Our Story</a>
+    <div class="lang keep" role="group" aria-label="Language"><button data-l="en" aria-pressed="true">EN</button><button data-l="th" aria-pressed="false">TH</button></div>
+  </nav>
+</header>
+<main id="main" class="order">
+<section class="o-head"><p class="eyebrow" data-o="eyebrow">Pre-order</p><h1 data-o="title">Order our chocolate</h1><p data-o="lead">Choose what you like, then send your order to us on LINE.</p>
+  <ol class="how"><li data-o="s1">Order by Friday midnight</li><li data-o="s2">We make it on Saturday</li><li data-o="s3">Delivered on Sunday</li></ol>
+  <p class="date" id="date"></p><p class="area" data-o="area">Bangkok and nearby only. Motorbike delivery ฿100.</p>
+  <noscript><p>Please message us on LINE to order.</p></noscript></section>
+<section class="o-sec"><h2 data-o="sets">Gift box sets</h2><p class="hint" data-o="tap"></p><div id="sets"></div></section>
+<section class="o-sec"><h2 data-o="single">Single-flavor bars &amp; boxes</h2><div id="singles"></div><h3 class="pick" data-o="chooseT">Choose your flavor</h3><p class="hint" data-o="scale"></p><div id="flavors"></div></section>
+<section class="o-sec"><h2 data-o="cacao">Ceremonial cacao</h2><p data-o="cacaoD"></p><div id="cacao"></div></section>
+<section class="o-sec" id="checkout"><h2 data-o="details">Delivery details</h2>
+  <label class="field"><span data-o="name"></span><input id="name" autocomplete="name"></label>
+  <label class="field"><span data-o="phone"></span><input id="phone" type="tel" autocomplete="tel"></label>
+  <label class="check"><input type="checkbox" id="gift"><span data-o="gift"></span></label>
+  <div id="ownAddress"><label class="field"><span data-o="address"></span><textarea id="address" rows="3" autocomplete="street-address"></textarea></label></div>
+  <div id="giftFields" hidden><label class="field"><span data-o="rname"></span><input id="rname" ></label><label class="field"><span data-o="rphone"></span><input id="rphone" type="tel"></label><label class="field"><span data-o="raddress"></span><textarea id="raddress" rows="3" ></textarea></label><label class="field"><span data-o="note"></span><textarea id="note" rows="3" maxlength="200"></textarea></label></div>
+  <h2 data-o="summary">Your order</h2>
+  <ul id="summary" class="summary"></ul>
+  <p data-o="pay"></p>
+  <p id="status" class="status" role="status"></p>
+  <button type="button" class="btn big" id="send"><span data-o="send">Send order on LINE</span><span class="arrow" aria-hidden="true">→</span></button>
+  <p class="hint" data-o="help"></p>
+  <div class="alt"><button type="button" class="ghost" id="copy" data-o="copy">Copy order</button><a class="ghost" id="chat" target="_blank" rel="noopener" data-o="chat">Open our LINE chat</a></div>
+  <textarea id="fallback" rows="8" hidden readonly></textarea>
+</section>
+<dialog id="photo" aria-labelledby="photoName"><img id="photoImg" alt=""><h3 id="photoName"></h3><p class="hint" data-o="sample"></p><button type="button" class="ghost" id="photoClose" data-o="close"></button></dialog>
+<div class="orderbar" id="bar" hidden><span id="barText"></span><button type="button" class="btn" id="review"><span data-o="review">Review order</span></button></div>
+</main>
+<footer class="foot" id="contact">
+  <a class="logo" href="index.html" aria-label="Noirvana home"><img src="assets/logo/logo-gold.png" alt="Noirvana"></a>
+  <nav aria-label="Footer"><a href="products.html" data-i18n="nav.products">Products</a><a href="index.html#process" data-i18n="nav.chapters">Process</a><a href="index.html#story" data-i18n="nav.story">Our Story</a></nav>
+  <div class="follow"><span data-i18n="foot.follow">Follow us</span><a href="https://www.instagram.com/noirvana.cc" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/noirvana.cc" target="_blank" rel="noopener">Facebook</a><a href="https://line.me/R/ti/p/%40028lpadi" target="_blank" rel="noopener">LINE OA</a></div>
+  <div class="small"><span>© 2026 Noirvana. <span data-i18n="foot.rights">All rights reserved.</span></span><span>Life well lived.</span></div>
+</footer>
+<script src="assets/js/main.js?v=13"></script>
+<script src="assets/js/order.js?v=13"></script>
+</body></html>

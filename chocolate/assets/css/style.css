@@ -270,23 +270,44 @@ html[lang="th"] .foot .label{letter-spacing:.04em;font-size:15px}
 body:has(.orderbar:not([hidden])) .foot{padding-bottom:110px}
 body{overflow-x:clip}
 
-/* Chapter detail page */
+.card img[src*="top-picks"]{object-position:50% 58%}
+
+/* story: three chapters, each with Polaroid photos on alternating sides */
+.story-body{max-width:940px}
+article.story-body>blockquote{max-width:640px;margin-inline:auto}
+.story-body>.btn{display:flex;width:max-content;margin-inline:auto}
+.chapter{display:flow-root;margin-bottom:56px}
+.photos{display:flex;align-items:flex-start;gap:18px;margin-bottom:28px}
+.chapter.left .photos{float:left;margin-right:40px}
+.chapter.right .photos{float:right;margin-left:40px}
+.polaroid{width:280px;margin:8px 0;padding:12px 12px 10px;background:#f4ede1;color:#2a1b12;border-radius:3px;box-shadow:0 14px 34px rgba(0,0,0,.55);transform:rotate(-3deg)}
+.right .polaroid{transform:rotate(3deg)}
+.pair .polaroid{width:244px;padding:10px 10px 8px}
+.pair .polaroid figcaption{font-size:23px}
+.pair .polaroid+.polaroid{transform:rotate(3deg);margin-top:36px}
+.polaroid .frame,.polaroid img{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:1;object-fit:cover}
+.polaroid .frame{background:#d9cfbf;color:#6b5a4a;font-size:15px;text-align:center}
+.polaroid figcaption{white-space:nowrap;margin-top:8px;text-align:center;font:500 26px/1.2 "Caveat","Mali",cursive}
+html[lang="th"] .polaroid figcaption{font-size:17px;line-height:1.5}
+@media(max-width:759px){
+  .chapter.left .photos,.chapter.right .photos{float:none;justify-content:center;margin:0 0 32px}
+  .polaroid{width:min(260px,76vw)}
+  .chapter.pair .photos{flex-direction:column;align-items:center;gap:24px}
+  .pair .polaroid{width:min(260px,76vw)}
+  .pair .polaroid+.polaroid{margin-top:0}
+}
+
+@media(min-width:760px) and (max-width:999px){
+  .chapter.pair .photos{float:none;justify-content:center;margin:0 0 32px}
+}
+
+/* Story page hero */
 .c-hero{position:relative;min-height:78vh;display:grid;align-items:end;padding:140px var(--gutter) 64px;overflow:hidden}
 .c-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.45)}
 .c-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(15,9,7,.3),var(--bg))}
 .c-hero > div{position:relative;z-index:2}
 .c-hero h1{font:700 clamp(48px,9vw,150px)/.95 var(--font-head);text-transform:uppercase;color:var(--gold-soft);margin:14px 0 24px}
 html[lang="th"] .c-hero h1{text-transform:none;line-height:1.1}
-.c-hero p{max-width:620px;font-size:21px;color:#e6d9c8}
-.c-body{padding:90px var(--gutter);display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
-.c-body article{border-top:1px solid var(--gold);padding-top:22px}
-.c-body h2{font:700 22px/1.2 var(--font-head);margin-bottom:12px}
-.c-body p{color:var(--muted)}
-.c-nav{display:flex;justify-content:space-between;gap:24px;padding:0 var(--gutter) 110px;flex-wrap:wrap}
-.c-nav a{font:700 clamp(22px,3vw,40px)/1.1 var(--font-head);color:var(--gold-soft);display:block}
-.c-nav small{display:block;font:400 12px var(--font-head);letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
-.c-nav a:hover{color:var(--text)}
-@media(max-width:860px){.c-body{grid-template-columns:1fr}}
 
 /* Reveal */
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease}

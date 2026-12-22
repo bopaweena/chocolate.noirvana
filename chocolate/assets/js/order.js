@@ -52,7 +52,7 @@ const FLAVORS = [ // [code, menu name, level]
  ["12","Date & Almond",1],["11","Banana & Almond",1],["10","Mango & Mung Bean",1],["09","Longan & Almond",1],
  ["08","Peach & Almond",2],["07","Apricot & Almond",2],["06","Strawberry & Almond",2],["05","Cranberry & Almond",2],
  ["04","Blueberry & Watermelon Seed",3],["03","Fig & Almond",3],["02","Tamarind & Almond",3],["01","Noir (100% Pure Dark)",3]];
-const PHOTOS = {top:"assets/img/pieces.jpg", journey:"assets/img/journey-box.jpg", sig:"assets/img/signature.jpg", bar:"assets/img/bars.jpg", box:"assets/img/pieces.jpg",
+const PHOTOS = {top:"assets/img/top-picks.jpg", journey:"assets/img/journey-box.jpg", sig:"assets/img/signature.jpg", bar:"assets/img/bars.jpg", box:"assets/img/pieces.jpg",
  pack:"assets/img/cacao-pack.jpg", can:"assets/img/cacao-can.jpg"};
 const CANS = ["spice","cinnamon","strawberry","coconut"];
 // cacao cards: each opens a popup listing its choices
@@ -242,6 +242,6 @@ $("#chat").href = `https://line.me/R/ti/p/${encodeURIComponent(LINE_ID)}`;
 $("#review").addEventListener("click", ()=>$("#checkout").scrollIntoView());
 document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", renderAll));
 renderAll();
-})();
 // keep the date right on a page left open past the Friday cut-off
 setInterval(() => { $("#date").textContent = t("next") + deliveryDate(); }, 60e3);
+})();

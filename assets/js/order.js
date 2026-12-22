@@ -9,13 +9,13 @@ en:{
  eyebrow:"Shop", title:"Order our chocolate", lead:"Choose what you like, then send your order to us on LINE.",
  s1:"Order by Friday midnight", s2:"We make it on Saturday", s3:"Delivered on Sunday", next:"Next delivery: ",
  area:"Bangkok and nearby only.",
- sets:"Gift box sets", setsD:"A curation of products and flavors we'd like you to try.", singleD:"100% bean-to-bar craft chocolate. No additives. Natural sweetness from dried fruits.", top:"Top Picks", topD:"6 pieces, 66g\nOur 6 best-selling flavors.",
- journey:"Taste Journey", journeyD:"12 pieces, 132g\nAll 12 flavors.",
- sig:"Signature Collection", sigD:"3x chocolate bars with flavors of your choice, 1x top picks gift box set, and 1x ceremonial cacao variety pack", sigPick:"Choose 3 flavors", sigHint:"For the 3 chocolate bars in your set", chosenN:"of 3 chosen", cancel:"Cancel", edit:"Change", yourBars:"Your 3 bars", set:"Set", flav:"Choose from flavors", done:"Done", add:"Add", added:"Added to cart", sel:"Select flavor",
- single:"Single-flavor bars & boxes", chooseT:"Choose your flavor", barN:"Bar, 50g", boxN:"Box of 6, 66g", bar:"Bar", box:"Box", barD:"50g", boxD:"6 pieces, 66g",
+ sets:"Gift box sets", setsD:"A curation of products and flavors we'd like you to try.", singleD:"100% bean-to-bar craft chocolate. No additives. Natural sweetness from dried fruits.", topD:"6 pieces, 66g\nOur 6 best-selling flavors.",
+ journeyD:"12 pieces, 132g\nAll 12 flavors.",
+ sigD:"3x chocolate bars with flavors of your choice, 1x top picks gift box set, and 1x ceremonial cacao variety pack", sigPick:"Choose 3 flavors", sigHint:"For the 3 chocolate bars in your set", chosenN:"of 3 chosen", cancel:"Cancel", edit:"Change", yourBars:"Your 3 bars", set:"Set", flav:"Choose from flavors", done:"Done", add:"Add", added:"Added to cart", sel:"Select flavor",
+ single:"Single-flavor bars & boxes", chooseT:"Choose your flavor", barN:"Bar, 50g", boxN:"Box of 6, 66g", barD:"1 bar, 50g", boxD:"6 pieces, 66g",
  l1:"Sweet & easy", l2:"Fruity & balanced", l3:"Dark & intense", scale:"Sweetest first, darkest last. Sweetness comes from dried fruit.", noir:"No sugar, no fruit",
  cacao:"Ceremonial cacao", cacaoD:"Unalkalized raw cacao for drinking.",
- pack:"Ceremonial Cacao - Pack", packD:"5 packets, 50g", can:"Ceremonial Cacao - Can", canD:"100g",
+ packD:"5 packets, 50g", canD:"1 can, 100g",
  noirN:"Noir", variety:"Variety", pure:"100% pure dark", five:"5 flavors", spice:"Spice", cinnamon:"Cinnamon", strawberry:"Strawberry", coconut:"Coconut Milk",
  details:"Delivery details", name:"Your name", phone:"Your phone number", address:"Delivery address", gift:"This is a gift for someone else",
  rname:"Recipient's name", rphone:"Recipient's phone number", raddress:"Recipient's address", note:"Message for the note card",
@@ -31,13 +31,13 @@ th:{
  eyebrow:"ร้านค้า", title:"สั่งช็อกโกแลตของเรา", lead:"เลือกสินค้าที่ชอบ แล้วส่งรายการสั่งซื้อให้เราทาง LINE",
  s1:"สั่งภายในวันศุกร์ เที่ยงคืน", s2:"เราทำในวันเสาร์", s3:"จัดส่งวันอาทิตย์", next:"รอบส่งถัดไป: ",
  area:"ส่งเฉพาะกรุงเทพฯ และปริมณฑล",
- sets:"กล่องรวมรส", setsD:"สินค้าและรสชาติที่เราคัดสรรมาเชิญชวนให้ลอง", singleD:"ดาร์กช็อกโกแลตแฮนด์คราฟต์ 100% ไร้น้ำตาลทราย ความหวานธรรมชาติจากผลไม้", top:"กล่องรวมรสยอดนิยม", topD:"6 ชิ้น 66g\nรสขายดี 6 รส",
- journey:"กล่องการเดินทางของรสชาติ", journeyD:"12 ชิ้น 132g\nครบทั้ง 12 รส",
- sig:"ซิกเนเจอร์คอลเลกชัน", sigD:"ช็อกโกแลตบาร์ 3 แท่ง เลือกรสได้ กล่องรสยอดนิยม 1 กล่อง และคาเคาแพ็กรวมรส 1 แพ็ก", sigPick:"เลือก 3 รส", sigHint:"สำหรับช็อกโกแลตบาร์ 3 แท่งในชุด", chosenN:"จาก 3 รส", cancel:"ยกเลิก", edit:"เปลี่ยนรส", yourBars:"บาร์ 3 แท่งของคุณ", set:"ชุดที่", flav:"เลือกจากรสชาติ", done:"เสร็จแล้ว", add:"เพิ่ม", added:"เพิ่มลงตะกร้าแล้ว", sel:"เลือกรส",
- single:"บาร์และกล่องรสเดียว", chooseT:"เลือกรสชาติของคุณ", barN:"บาร์ 50g", boxN:"กล่อง 6 ชิ้น 66g", bar:"บาร์", box:"กล่อง", barD:"50g", boxD:"6 ชิ้น 66g",
+ sets:"กล่องรวมรส", setsD:"สินค้าและรสชาติที่เราคัดสรรมาเชิญชวนให้ลอง", singleD:"ดาร์กช็อกโกแลตแฮนด์คราฟต์ 100% ไร้น้ำตาลทราย ความหวานธรรมชาติจากผลไม้", topD:"6 ชิ้น 66g\nรสขายดี 6 รส",
+ journeyD:"12 ชิ้น 132g\nครบทั้ง 12 รส",
+ sigD:"ช็อกโกแลตบาร์ 3 แท่ง เลือกรสได้ กล่องรสยอดนิยม 1 กล่อง และคาเคาแพ็กรวมรส 1 แพ็ก", sigPick:"เลือก 3 รส", sigHint:"สำหรับช็อกโกแลตบาร์ 3 แท่งในชุด", chosenN:"จาก 3 รส", cancel:"ยกเลิก", edit:"เปลี่ยนรส", yourBars:"บาร์ 3 แท่งของคุณ", set:"ชุดที่", flav:"เลือกจากรสชาติ", done:"เสร็จแล้ว", add:"เพิ่ม", added:"เพิ่มลงตะกร้าแล้ว", sel:"เลือกรส",
+ single:"บาร์และกล่องรสเดียว", chooseT:"เลือกรสชาติของคุณ", barN:"บาร์ 50g", boxN:"กล่อง 6 ชิ้น 66g", barD:"1 แท่ง 50g", boxD:"6 ชิ้น 66g",
  l1:"ทานง่าย หวานฉ่ำ", l2:"เปรี้ยวอมหวานนุ่มนวล", l3:"เข้มข้น", scale:"เรียงจากหวานที่สุดไปเข้มที่สุด ความหวานมาจากผลไม้อบแห้ง", noir:"ไม่มีน้ำตาล ไม่มีผลไม้",
  cacao:"เซเรโมเนียลคาเคา", cacaoD:"คาเคาดิบสำหรับชงดื่ม ไม่ผ่านกระบวนการสกัดด่าง",
- pack:"เซเรโมเนียลคาเคา - แพ็กซอง", packD:"5 ซอง 50g", can:"เซเรโมเนียลคาเคา - กระป๋อง", canD:"100g",
+ packD:"5 ซอง 50g", canD:"1 กระป๋อง 100g",
  noirN:"Noir", variety:"รวมรส", pure:"ดาร์กแท้ 100%", five:"5 รส", spice:"เครื่องเทศ", cinnamon:"อบเชย", strawberry:"สตรอว์เบอร์รี", coconut:"กะทิ",
  details:"ข้อมูลจัดส่ง", name:"ชื่อของคุณ", phone:"เบอร์โทรของคุณ", address:"ที่อยู่จัดส่ง", gift:"ส่งเป็นของขวัญให้คนอื่น",
  rname:"ชื่อผู้รับ", rphone:"เบอร์โทรผู้รับ", raddress:"ที่อยู่ผู้รับ", note:"ข้อความในการ์ด",
@@ -50,8 +50,10 @@ th:{
  review:"ตรวจรายการ", item:"รายการ", itemsN:"รายการ",
  hello:"สวัสดี Noirvana ขอพรีออเดอร์ตามนี้ค่ะ/ครับ:", mGift:"ของขวัญถึง", mNote:"ข้อความในการ์ด", mFrom:"ผู้สั่ง", mTo:"จัดส่งที่", mDate:"วันจัดส่ง"}
 };
+// product names come from products.js, shared with the home page gallery
+PRODUCTS.forEach(p=>{ S.en[p.id]=p.en; S.th[p.id]=p.th; });
 
-// Numbers match the printed sheet in the 12-flavor Taste Journey box (assets/img/journey-box.jpg).
+// Numbers match the printed sheet in the 12-flavor Taste Journey box (assets/img/box-taste-journey.jpg).
 const FLAVORS = [ // [number, English name, level, Thai name]
  ["12","Date & Almond",1,"อินทผลัมและอัลมอนด์"],["11","Banana & Almond",1,"กล้วยและอัลมอนด์"],
  ["10","Mango & Mung Bean",1,"มะม่วงและถั่วเขียว"],["09","Longan & Almond",1,"ลำไยและอัลมอนด์"],
@@ -61,8 +63,7 @@ const FLAVORS = [ // [number, English name, level, Thai name]
  ["02","Tamarind & Almond",3,"มะขามและอัลมอนด์"],["01","Noir (100% Pure Dark)",3,"Noir (ดาร์กแท้ 100%)"]];
 const TOP_PICKS = ["12","10","08","07","06","05"];   // what is inside the Top Picks box
 const flavorName = c => FLAVORS.find(f=>f[0]===c)[lang()==="th" ? 3 : 1];
-const PHOTOS = {top:"assets/img/top-picks.jpg", journey:"assets/img/journey-box.jpg", sig:"assets/img/signature.jpg", bar:"assets/img/bars.jpg", box:"assets/img/pieces.jpg",
- pack:"assets/img/cacao-pack.jpg", can:"assets/img/cacao-can.jpg"};
+const PHOTOS = Object.fromEntries(PRODUCTS.map(p=>[p.id,p.photo]));
 const CANS = ["spice","cinnamon","strawberry","coconut"];
 // cacao cards: each opens a popup listing its choices
 const CACAO = {pack:["pn","pv"], can:["cn",...CANS.map(k=>"cf_"+k)]};

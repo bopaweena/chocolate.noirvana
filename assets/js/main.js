@@ -58,6 +58,7 @@ const store = { get(){ try{return localStorage.getItem("nv-lang")}catch(e){retur
 function setLang(l){
   document.documentElement.lang = l;
   document.querySelectorAll("[data-i18n]").forEach(el => { const v = T[l][el.dataset.i18n]; if(v!=null) el.innerHTML = v; });
+  document.querySelectorAll("[data-product]").forEach(el => el.alt = PRODUCTS.find(p => p.id === el.dataset.product)[l]);
   document.querySelectorAll(".lang button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.l === l)));
   const t = document.documentElement.dataset, k = "title"+l[0].toUpperCase()+l.slice(1); if(t[k]) document.title = t[k];
   store.set(l);

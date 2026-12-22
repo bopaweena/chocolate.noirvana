@@ -162,14 +162,15 @@ function saveSig(){
  renderSig(); renderSummary(); save(); $("#status").textContent = "";
  if(isNew) toast(`${t("added")}: 1 × ${P.sig.label()}`);
 }
-const PLUS = `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>`;
+// shopping cart with a plus inside: a plain plus on a photo can look like "zoom in"
+const CART = `<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1.5 3h3l2.7 12.5h11.6L21.5 7M13 4v7M9.5 7.5h7"/><circle cx="9" cy="20" r="1.3" fill="currentColor"/><circle cx="17" cy="20" r="1.3" fill="currentColor"/></svg>`;
 function renderFabs(){
  document.querySelectorAll(".slot").forEach(slot=>{
   const g = slot.dataset.pick, id = slot.dataset.add, name = t(slot.dataset.name);
   const n = g ? groupIds(g).reduce((s,k)=>s+(qty[k]||0),0) : (qty[id]||0);
   const label = `${t("add")}: ${name}${n?` (${n})`:""}`;
   const html = !g && openId===id && n ? stepper(id)
-   : `<button type="button" class="fab${n?" has":""}" ${g?`data-open="${g}" aria-haspopup="dialog"`:`data-fab="${id}"`} aria-label="${label}">${n||PLUS}</button>`;
+   : `<button type="button" class="fab${n?" has":""}" ${g?`data-open="${g}" aria-haspopup="dialog"`:`data-fab="${id}"`} aria-label="${label}">${n||CART}</button>`;
   // only redraw what changed, so other buttons don't animate again
   if(slot.dataset.html !== html){ slot.innerHTML = html; slot.dataset.html = html; }
   else if(slot.querySelector("output")) slot.querySelector("output").textContent = n;

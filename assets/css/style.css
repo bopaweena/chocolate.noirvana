@@ -181,7 +181,7 @@ html[lang="th"] .order h1,html[lang="th"] .order h2{text-transform:none;line-hei
 #sigpick:empty{display:none}
 .media{position:relative}
 .slot{position:absolute;right:8px;bottom:8px}
-.fab,.slot .step{border:2px solid #fff;background:rgba(0,0,0,.35);color:#fff;touch-action:manipulation}
+.fab,.slot .step{border:2px solid #fff;background:rgba(0,0,0,.55);color:#fff;touch-action:manipulation}
 .fab{display:flex;align-items:center;justify-content:center;width:48px;height:48px;padding:0;border-radius:50%;font:700 20px/1 var(--font-head);cursor:pointer}
 .fab svg{display:block}
 .fab:focus-visible{outline:3px solid var(--gold);outline-offset:2px}

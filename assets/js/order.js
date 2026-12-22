@@ -56,8 +56,8 @@ const FLAVORS = [ // [number, English name, level, Thai name]
  ["12","Date & Almond",1,"อินทผลัมและอัลมอนด์"],["11","Banana & Almond",1,"กล้วยและอัลมอนด์"],
  ["10","Mango & Mung Bean",1,"มะม่วงและถั่วเขียว"],["09","Longan & Almond",1,"ลำไยและอัลมอนด์"],
  ["08","Peach & Almond",2,"พีชและอัลมอนด์"],["07","Strawberry & Almond",2,"สตรอว์เบอร์รีและอัลมอนด์"],
- ["06","Cranberry & Almond",2,"แครนเบอร์รีและอัลมอนด์"],["04","Apricot & Almond",2,"แอปริคอตและอัลมอนด์"],
- ["05","Blueberry & Watermelon Seed",3,"บลูเบอร์รีและเมล็ดแตงโม"],["03","Fig & Almond",3,"มะเดื่อฝรั่งและอัลมอนด์"],
+ ["06","Cranberry & Almond",2,"แครนเบอร์รีและอัลมอนด์"],["05","Blueberry & Watermelon Seed",2,"บลูเบอร์รีและเมล็ดแตงโม"],
+ ["04","Apricot & Almond",3,"แอปริคอตและอัลมอนด์"],["03","Fig & Almond",3,"มะเดื่อฝรั่งและอัลมอนด์"],
  ["02","Tamarind & Almond",3,"มะขามและอัลมอนด์"],["01","Noir (100% Pure Dark)",3,"Noir (ดาร์กแท้ 100%)"]];
 const TOP_PICKS = ["12","10","08","07","06","05"];   // what is inside the Top Picks box
 const flavorName = c => FLAVORS.find(f=>f[0]===c)[lang()==="th" ? 3 : 1];

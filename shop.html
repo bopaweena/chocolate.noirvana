@@ -51,7 +51,7 @@
   <div class="alt"><button type="button" class="ghost" id="copy" data-o="copy">Copy order</button><a class="ghost" id="chat" target="_blank" rel="noopener" data-o="chat">Open our LINE chat</a></div>
   <textarea id="fallback" rows="8" hidden readonly></textarea>
 </section>
-<dialog id="pick" aria-labelledby="pickTitle"><h3 id="pickTitle"></h3><p class="hint" id="pickHint"></p><div id="pickList"></div><div class="pick-foot"><button type="button" class="btn big" id="pickClose" data-o="done"></button></div></dialog>
+<dialog id="pick" aria-labelledby="pickTitle"><h3 id="pickTitle"></h3><p class="hint" id="pickHint"></p><div id="pickList"></div><div class="pick-foot"><p id="pickCount" role="status" hidden></p><button type="button" class="ghost" id="pickCancel" data-o="cancel" hidden></button><button type="button" class="btn big" id="pickClose" data-o="done"></button></div></dialog>
 <div class="toast" id="toast" role="status"></div>
 <div class="orderbar" id="bar" hidden><span id="barText"></span><button type="button" class="btn" id="review"><span data-o="review">Review order</span></button></div>
 </main>

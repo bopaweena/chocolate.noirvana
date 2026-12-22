@@ -9,9 +9,9 @@ en:{
  eyebrow:"Shop", title:"Order our chocolate", lead:"Choose what you like, then send your order to us on LINE.",
  s1:"Order by Friday midnight", s2:"We make it on Saturday", s3:"Delivered on Sunday", next:"Next delivery: ",
  area:"Bangkok and nearby only.",
- sets:"Gift box sets", setsD:"A curation of products and flavors we'd like you to try.", singleD:"100% bean-to-bar craft chocolate. No additives. Natural sweetness from dried fruits.", top:"Top Picks", topD:"6 pieces, 66g\nOur 6 best-selling flavors.", topSee:"See the 6 flavors",
+ sets:"Gift box sets", setsD:"A curation of products and flavors we'd like you to try.", singleD:"100% bean-to-bar craft chocolate. No additives. Natural sweetness from dried fruits.", top:"Top Picks", topD:"6 pieces, 66g\nOur 6 best-selling flavors.",
  journey:"Taste Journey", journeyD:"12 pieces, 132g\nAll 12 flavors.",
- sig:"Signature Collection", sigD:"3x chocolate bars with flavors of your choice, 1x top picks gift box set, and 1x ceremonial cacao variety pack", pick:"Choose bar", set:"Set", choose:"Choose a flavor", flav:"Choose from flavors", done:"Done", add:"Add", added:"Added to cart", sel:"Select flavor",
+ sig:"Signature Collection", sigD:"3x chocolate bars with flavors of your choice, 1x top picks gift box set, and 1x ceremonial cacao variety pack", sigPick:"Choose 3 flavors", sigHint:"For the 3 chocolate bars in your set", chosenN:"of 3 chosen", cancel:"Cancel", edit:"Change", yourBars:"Your 3 bars", set:"Set", flav:"Choose from flavors", done:"Done", add:"Add", added:"Added to cart", sel:"Select flavor",
  single:"Single-flavor bars & boxes", chooseT:"Choose your flavor", barN:"Bar, 50g", boxN:"Box of 6, 66g", bar:"Bar", box:"Box", barD:"50g", boxD:"6 pieces, 66g",
  l1:"Sweet & easy", l2:"Fruity & balanced", l3:"Dark & intense", scale:"Sweetest first, darkest last. Sweetness comes from dried fruit.", noir:"No sugar, no fruit",
  cacao:"Ceremonial cacao", cacaoD:"Unalkalized raw cacao for drinking.",
@@ -23,17 +23,17 @@ en:{
  pay:"Payment by PromptPay or bank transfer. We confirm your order on LINE and send the payment details.",
  send:"Send order on LINE", copy:"Copy order", copied:"Copied. Paste it into our LINE chat.", chat:"Open our LINE chat",
  help:"LINE did not open with your order? Copy it, open our chat and paste it.",
- need:"Please fill in: ", flavors:"the bar flavors for your Signature Collection",
- incl:"includes delivery", errPick:"Please choose a flavor", errFill:"Please fill this in", errPhone:"Please enter a full phone number, e.g. 081 234 5678", errItems:"Please choose at least one item first",
+ need:"Please fill in: ",
+ incl:"includes delivery", errFill:"Please fill this in", errPhone:"Please enter a full phone number, e.g. 081 234 5678", errItems:"Please choose at least one item first",
  review:"Review order", item:"item", itemsN:"items",
  hello:"Hello Noirvana, I would like to pre-order:", mGift:"GIFT to", mNote:"Note card", mFrom:"Ordered by", mTo:"Deliver to", mDate:"Delivery"},
 th:{
  eyebrow:"ร้านค้า", title:"สั่งช็อกโกแลตของเรา", lead:"เลือกสินค้าที่ชอบ แล้วส่งรายการสั่งซื้อให้เราทาง LINE",
  s1:"สั่งภายในวันศุกร์ เที่ยงคืน", s2:"เราทำในวันเสาร์", s3:"จัดส่งวันอาทิตย์", next:"รอบส่งถัดไป: ",
  area:"ส่งเฉพาะกรุงเทพฯ และปริมณฑล",
- sets:"กล่องรวมรส", setsD:"สินค้าและรสชาติที่เราคัดสรรมาเชิญชวนให้ลอง", singleD:"ดาร์กช็อกโกแลตแฮนด์คราฟต์ 100% ไร้น้ำตาลทราย ความหวานธรรมชาติจากผลไม้", top:"กล่องรวมรสยอดนิยม", topD:"6 ชิ้น 66g\nรสขายดี 6 รส", topSee:"ดูทั้ง 6 รส",
+ sets:"กล่องรวมรส", setsD:"สินค้าและรสชาติที่เราคัดสรรมาเชิญชวนให้ลอง", singleD:"ดาร์กช็อกโกแลตแฮนด์คราฟต์ 100% ไร้น้ำตาลทราย ความหวานธรรมชาติจากผลไม้", top:"กล่องรวมรสยอดนิยม", topD:"6 ชิ้น 66g\nรสขายดี 6 รส",
  journey:"กล่องการเดินทางของรสชาติ", journeyD:"12 ชิ้น 132g\nครบทั้ง 12 รส",
- sig:"ซิกเนเจอร์คอลเลกชัน", sigD:"ช็อกโกแลตบาร์ 3 แท่ง เลือกรสได้ กล่องรสยอดนิยม 1 กล่อง และคาเคาแพ็กรวมรส 1 แพ็ก", pick:"เลือกแท่งที่", set:"ชุดที่", choose:"เลือกรสชาติ", flav:"เลือกจากรสชาติ", done:"เสร็จแล้ว", add:"เพิ่ม", added:"เพิ่มลงตะกร้าแล้ว", sel:"เลือกรส",
+ sig:"ซิกเนเจอร์คอลเลกชัน", sigD:"ช็อกโกแลตบาร์ 3 แท่ง เลือกรสได้ กล่องรสยอดนิยม 1 กล่อง และคาเคาแพ็กรวมรส 1 แพ็ก", sigPick:"เลือก 3 รส", sigHint:"สำหรับช็อกโกแลตบาร์ 3 แท่งในชุด", chosenN:"จาก 3 รส", cancel:"ยกเลิก", edit:"เปลี่ยนรส", yourBars:"บาร์ 3 แท่งของคุณ", set:"ชุดที่", flav:"เลือกจากรสชาติ", done:"เสร็จแล้ว", add:"เพิ่ม", added:"เพิ่มลงตะกร้าแล้ว", sel:"เลือกรส",
  single:"บาร์และกล่องรสเดียว", chooseT:"เลือกรสชาติของคุณ", barN:"บาร์ 50g", boxN:"กล่อง 6 ชิ้น 66g", bar:"บาร์", box:"กล่อง", barD:"50g", boxD:"6 ชิ้น 66g",
  l1:"ทานง่าย หวานฉ่ำ", l2:"เปรี้ยวอมหวานนุ่มนวล", l3:"เข้มข้น", scale:"เรียงจากหวานที่สุดไปเข้มที่สุด ความหวานมาจากผลไม้อบแห้ง", noir:"ไม่มีน้ำตาล ไม่มีผลไม้",
  cacao:"เซเรโมเนียลคาเคา", cacaoD:"คาเคาดิบสำหรับชงดื่ม ไม่ผ่านกระบวนการสกัดด่าง",
@@ -45,8 +45,8 @@ th:{
  pay:"ชำระผ่านพร้อมเพย์หรือโอนเข้าบัญชี เราจะยืนยันออเดอร์และส่งรายละเอียดการชำระเงินทาง LINE",
  send:"ส่งออเดอร์ทาง LINE", copy:"คัดลอกรายการ", copied:"คัดลอกแล้ว นำไปวางในแชต LINE ของเราได้เลย", chat:"เปิดแชต LINE ของเรา",
  help:"ถ้า LINE ไม่เปิดพร้อมรายการ ให้คัดลอกรายการ เปิดแชตของเรา แล้ววาง",
- need:"กรุณากรอก: ", flavors:"รสบาร์ของซิกเนเจอร์คอลเลกชัน",
- incl:"รวมค่าส่งแล้ว", errPick:"กรุณาเลือกรสชาติ", errFill:"กรุณากรอกช่องนี้", errPhone:"กรุณากรอกเบอร์โทรให้ครบ เช่น 081 234 5678", errItems:"กรุณาเลือกสินค้าอย่างน้อย 1 รายการก่อน",
+ need:"กรุณากรอก: ",
+ incl:"รวมค่าส่งแล้ว", errFill:"กรุณากรอกช่องนี้", errPhone:"กรุณากรอกเบอร์โทรให้ครบ เช่น 081 234 5678", errItems:"กรุณาเลือกสินค้าอย่างน้อย 1 รายการก่อน",
  review:"ตรวจรายการ", item:"รายการ", itemsN:"รายการ",
  hello:"สวัสดี Noirvana ขอพรีออเดอร์ตามนี้ค่ะ/ครับ:", mGift:"ของขวัญถึง", mNote:"ข้อความในการ์ด", mFrom:"ผู้สั่ง", mTo:"จัดส่งที่", mDate:"วันจัดส่ง"}
 };
@@ -69,7 +69,8 @@ const CACAO = {pack:["pn","pv"], can:["cn",...CANS.map(k=>"cf_"+k)]};
 
 const qty = {}, sigBars = [];
 let openId = null, openTimer;   // item whose button is expanded into − count +
-let picking = null;   // which flavor popup is open: "bar", "box", "pack", "can" or "top" (a plain list)
+let picking = null;   // which flavor popup is open: "bar", "box", "pack", "can", "top" or "journey" (plain lists), or "sig" (tick 3 flavors)
+let ticked = [], sigSet = 0;   // Signature popup: flavors ticked so far, and which set they are for
 const $ = s => document.querySelector(s);
 const t = k => S[lang()][k];
 const lang = () => document.documentElement.lang === "th" ? "th" : "en";
@@ -94,12 +95,15 @@ const groupIds = g => CACAO[g] || FLAVORS.map(f=>g+f[0]);
 const media = (id, name=id, attr=`data-add="${id}"`) => `<div class="media">
  <div class="thumb"><img src="${PHOTOS[id]}" alt="${t(name)}"></div>
  <div class="slot" ${attr} data-name="${name}"></div></div>`;
-const setLine = (id, desc, cls="", more="") => `<div class="card ${cls}">${media(id)}
- <h3>${t(id)}</h3><p>${desc}</p>${more}<b>${baht(P[id].price)}</b></div>`;
+// Top Picks and Taste Journey: the second description line opens the flavor list
+const setLine = (id, desc, cls="") => `<div class="card ${cls}">${media(id)}
+ <h3>${t(id)}</h3><p>${desc}</p><b>${baht(P[id].price)}</b></div>`;
 const dots = n => `<span class="dots" aria-hidden="true">${[1,2,3].map(i=>`<i class="${i<=n?"on":""}"></i>`).join("")}</span>`;
 
+const flavorLink = id => { const [size, line] = t(id+"D").split("\n"); return `${size}\n<button type="button" class="see" data-open="${id}" aria-haspopup="dialog">${line}</button>`; };
+
 function renderMenu(){
- $("#sets").innerHTML = setLine("top",t("topD"),"",`<button type="button" class="see" data-open="top" aria-haspopup="dialog">${t("topSee")}</button>`) + setLine("journey",t("journeyD")) + setLine("sig",t("sigD"),"wide") + `<div id="sigpick"></div>`;
+ $("#sets").innerHTML = setLine("top",flavorLink("top")) + setLine("journey",flavorLink("journey")) + setLine("sig",t("sigD"),"wide") + `<div id="sigpick"></div>`;
  $("#singles").innerHTML = [["bar","barN",250],["box","boxN",330]].map(([id,name,price])=>`<div class="card">${media(id,name,`data-pick="${id}" aria-haspopup="dialog"`)}
    <h3>${t(id)}</h3><p>${t(id+"D")}</p><b>${baht(price)}</b></div>`).join("");
  $("#cacao").innerHTML = Object.entries(CACAO).map(([g,ids])=>{
@@ -113,18 +117,50 @@ const cacaoName = id => id==="pv" ? t("variety") : id.startsWith("cf_") ? t(id.s
 const cacaoNote = id => (id==="pv" ? t("five")+" · " : id.startsWith("cf_") ? "" : t("pure")+" · ") + baht(P[id].price);
 function renderPick(){
  const g = picking, cacao = CACAO[g];
- if(g==="top"){
-  $("#pickTitle").textContent = t("top");
-  $("#pickHint").textContent = t("topD").replace("\n"," · ");
-  $("#pickList").innerHTML = `<ul class="inside">${TOP_PICKS.map(c=>`<li>${flavorName(c)}</li>`).join("")}</ul>`;
+ $("#pickCancel").hidden = $("#pickCount").hidden = g!=="sig";
+ $("#pickClose").disabled = false;
+ // flavors under their three taste headings; row() draws one flavor
+ const levels = row => [1,2,3].map(l=>`<div class="level"><h3>${t("l"+l)} ${dots(l)}</h3>${FLAVORS.filter(f=>f[2]===l).map(([c])=>row(c)).join("")}</div>`).join("");
+ const flavorText = c => `<span class="code">${c}</span><span class="fname">${flavorName(c)}${c==="01"?`<small>${t("noir")}</small>`:""}</span>`;
+ if(g==="top" || g==="journey"){
+  $("#pickTitle").textContent = t(g);
+  $("#pickHint").textContent = t(g+"D").replace("\n"," · ");
+  $("#pickList").innerHTML = g==="journey" ? levels(c=>`<div class="row">${flavorText(c)}</div>`)
+   : `<ul class="inside">${TOP_PICKS.map(c=>`<li>${flavorName(c)}</li>`).join("")}</ul>`;
+  return;
+ }
+ if(g==="sig"){
+  $("#pickTitle").textContent = t("sigPick");
+  $("#pickHint").textContent = t("sigHint");
+  $("#pickList").innerHTML = levels(c=>`<label class="row tick"><input type="checkbox" data-tick="${c}" ${ticked.includes(c)?"checked":""}>${flavorText(c)}</label>`);
+  renderTicks();
   return;
  }
  $("#pickTitle").textContent = cacao ? t("flav") : `${t(g==="bar"?"barN":"boxN")} · ${baht(g==="bar"?250:330)}`;
  $("#pickHint").textContent = cacao ? `${t(g)} · ${t(g+"D")}` : t("scale");
  $("#pickList").innerHTML = cacao
   ? cacao.map(id=>`<div class="row"><span class="fname">${cacaoName(id)}<small>${cacaoNote(id)}</small></span>${stepper(id)}</div>`).join("")
-  : [1,2,3].map(l=>`<div class="level"><h3>${t("l"+l)} ${dots(l)}</h3>` +
-      FLAVORS.filter(f=>f[2]===l).map(([c])=>`<div class="row"><span class="code">${c}</span><span class="fname">${flavorName(c)}${c==="01"?`<small>${t("noir")}</small>`:""}</span>${stepper(g+c)}</div>`).join("") + `</div>`).join("");
+  : levels(c=>`<div class="row">${flavorText(c)}${stepper(g+c)}</div>`);
+}
+// Done works at exactly 3; with 3 ticked the others wait until one is unticked
+function renderTicks(){
+ const full = ticked.length===3;
+ document.querySelectorAll("[data-tick]").forEach(el=>{ el.disabled = full && !el.checked; });
+ $("#pickCount").textContent = lang()==="th" ? `เลือกแล้ว ${ticked.length} ${t("chosenN")}` : `${ticked.length} ${t("chosenN")}`;
+ $("#pickClose").disabled = !full;
+}
+// set: which Signature set to choose for; one past the last means a new set, added only on Done
+function openSig(set){
+ if(set>=20) return;
+ sigSet = set; ticked = sigBars.slice(set*3, set*3+3); openPick("sig");
+}
+function openPick(g){ expand(null); picking = g; renderPick(); $("#pick").showModal(); $("#pick").scrollTop = 0; }
+function saveSig(){
+ const isNew = sigSet*3 >= sigBars.length;
+ sigBars.splice(sigSet*3, 3, ...FLAVORS.map(f=>f[0]).filter(c=>ticked.includes(c)));
+ qty.sig = sigBars.length/3;
+ renderSig(); renderSummary(); save(); $("#status").textContent = "";
+ if(isNew) toast(`${t("added")}: 1 × ${P.sig.label()}`);
 }
 const PLUS = `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>`;
 function renderFabs(){
@@ -150,10 +186,11 @@ function toast(text){
  const el = $("#toast"); el.textContent = text; el.classList.add("show");
  clearTimeout(toastTimer); toastTimer = setTimeout(()=>el.classList.remove("show"), 2200);
 }
+const sigNames = set => sigBars.slice(set*3, set*3+3).map(flavorName).join(", ");
 function renderSig(){
  const n = qty.sig||0; sigBars.length = n*3;
- $("#sigpick").innerHTML = Array.from({length:n*3},(_,i)=>`<label class="field">${n>1?`${t("set")} ${Math.floor(i/3)+1} · `:""}${t("pick")} ${i%3+1}
-   <select data-sig="${i}"><option value="">${t("choose")}</option>${FLAVORS.map(([c])=>`<option value="${c}" ${sigBars[i]===c?"selected":""}>${c} ${flavorName(c)}</option>`).join("")}</select></label>`).join("");
+ $("#sigpick").innerHTML = Array.from({length:n},(_,i)=>`<div class="sigset"><p><b>${n>1?`${t("set")} ${i+1}`:t("yourBars")}</b>${sigNames(i)}</p>
+   <button type="button" class="see" data-edit="${i}" aria-haspopup="dialog" aria-label="${t("edit")}${n>1?` ${t("set")} ${i+1}`:""}">${t("edit")}</button></div>`).join("");
 }
 
 const chosen = () => Object.keys(P).filter(id=>qty[id]>0);
@@ -170,7 +207,7 @@ function deliveryDate(){
 
 function renderSummary(){
  const ids = chosen(), sub = subtotal(), n = count();
- $("#summary").innerHTML = ids.length ? ids.map(id=>`<li class="line"><span>${P[id].label()}</span>${stepper(id)}<span>${baht(P[id].price*qty[id])}</span></li>`).join("") +
+ $("#summary").innerHTML = ids.length ? ids.map(id=>`<li class="line"><span>${P[id].label()}${id==="sig"?Array.from({length:qty.sig},(_,i)=>`<small>${qty.sig>1?i+1+". ":""}${sigNames(i)}</small>`).join(""):""}</span>${stepper(id)}<span>${baht(P[id].price*qty[id])}</span></li>`).join("") +
    `<li class="sub"><span>${t("subtotal")}</span><span>${baht(sub)}</span></li><li><span>${t("delivery")}</span><span>${baht(DELIVERY)}</span></li>
     <li class="total"><span>${t("total")}</span><span>${baht(sub+DELIVERY)}</span></li>` : `<li>${t("empty")}</li>`;
  renderFabs();
@@ -199,7 +236,6 @@ const phoneOk = v => /^(0\d{8,9}|\+?[1-9]\d{8,14})$/.test(v.replace(/[๐-๙]/g
 // every problem, in page order: [form field, message beside it, name in the summary line]
 function problems(){
  const out = [];
- document.querySelectorAll("[data-sig]").forEach(el=>{ if(!el.value) out.push([el, t("errPick"), t("flavors")]); });
  ($("#gift").checked?["name","phone","rname","rphone","raddress"]:["name","phone","address"]).forEach(id=>{
   if(!val(id)) out.push([$("#"+id), t("errFill"), t(id)]);
   else if(id.endsWith("phone") && !phoneOk(val(id))) out.push([$("#"+id), t("errPhone"), t(id)]);
@@ -239,7 +275,9 @@ function restore(){
  try{
   const o = JSON.parse(sessionStorage.getItem(SAVE)); if(!o) return;
   Object.keys(P).forEach(id=>{ const n = Math.floor(o.qty[id]); if(n>0) qty[id] = Math.min(20,n); });
-  o.sigBars.forEach((c,i)=>{ if(FLAVORS.some(f=>f[0]===c)) sigBars[i] = c; });
+  // only whole sets of 3 known flavors count
+  for(let i=0;i<o.sigBars.length && i<60;i+=3){ const set = o.sigBars.slice(i,i+3); if(set.length===3 && set.every(c=>FLAVORS.some(f=>f[0]===c))) sigBars.push(...set); }
+  qty.sig = sigBars.length/3;
   FIELDS.forEach(id=>{ $("#"+id).value = o.fields[id]||""; });
   $("#gift").checked = !!o.gift;
  }catch(e){}
@@ -261,6 +299,7 @@ document.addEventListener("click", e=>{
  const step = e.target.closest("[data-d]");
  if(step){
   const {id, d} = step.dataset, inSummary = !!step.closest("#summary"), slot = step.closest(".slot");
+  if(id==="sig" && d==="1"){ openSig(qty.sig||0); return; }
   change(id, Number(d));
   if(slot) expand(qty[id] ? id : null);
   // redrawn parts: put keyboard focus back on the same button
@@ -272,17 +311,30 @@ document.addEventListener("click", e=>{
  const fab = e.target.closest("[data-fab]");
  if(fab){
   const id = fab.dataset.fab, slot = fab.closest(".slot");
+  if(id==="sig" && !qty.sig){ openSig(0); return; }
   if(!qty[id]){ change(id,1); toast(`${t("added")}: 1 × ${P[id].label()}`); }   // first tap adds one
   else { expand(id); $("#toast").classList.remove("show"); }                    // next tap opens − count +
   slot.querySelector("button")?.focus({preventScroll:true});
   return;
  }
  const open = e.target.closest("[data-open]");
- if(open){ expand(null); picking = open.dataset.open; renderPick(); $("#pick").showModal(); $("#pick").scrollTop = 0; }
+ if(open){ openPick(open.dataset.open); return; }
+ const edit = e.target.closest("[data-edit]");
+ if(edit) openSig(Number(edit.dataset.edit));
 });
-document.addEventListener("change", e=>{ if(e.target.dataset.sig!=null) { sigBars[e.target.dataset.sig] = e.target.value; clearError(e.target); } save(); });
+document.addEventListener("change", e=>{
+ const c = e.target.dataset.tick;
+ if(c){ ticked = e.target.checked ? [...ticked,c] : ticked.filter(x=>x!==c); renderTicks(); }
+ save();
+});
 document.addEventListener("input", e=>{ if(e.target.closest(".field")){ clearError(e.target); save(); } });
-$("#pick").addEventListener("click", e=>{ if(e.target.id==="pick" || e.target.id==="pickClose") $("#pick").close(); });
+$("#pick").addEventListener("click", e=>{
+ const done = e.target.id==="pickClose", sig = picking==="sig";
+ if(!done && e.target.id!=="pick" && e.target.id!=="pickCancel") return;
+ if(done && sig) saveSig();
+ $("#pick").close();
+ if(done && sig && !document.activeElement?.closest("#summary")) document.querySelector(`[data-edit="${sigSet}"]`)?.focus({preventScroll:true});
+});
 $("#pick").addEventListener("close", ()=>{ picking = null; });
 $("#gift").addEventListener("change", ()=>{ clearErrors(); showGift(); });
 $("#send").addEventListener("click", ()=>{ if(check()) location.href = `https://line.me/R/oaMessage/${encodeURIComponent(LINE_ID)}/?${encodeURIComponent(message())}`; });

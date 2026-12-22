@@ -395,7 +395,21 @@ html[lang="th"] .c-hero h1{text-transform:none;line-height:1.1}
 @media(prefers-reduced-motion:reduce){.how li,.how li:hover .how-icon svg{animation:none}}
 
 /* shop: Top Picks flavor list, messages beside fields, delivery note in the order bar */
-.see{align-self:flex-start;padding:8px 12px;border:0;background:none;color:var(--gold-soft);font:400 13px/1.4 var(--font-body);text-align:left;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.see{position:relative;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.see::after{content:"";position:absolute;inset:-10px -8px}   /* larger tap area */
+.sigset{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 12px;border-top:1px solid var(--line);font-size:17px;line-height:1.45}
+.sigset:first-child{border-top:0}
+.sigset b{display:block;color:var(--gold-soft);font-size:15px}
+.sigset .see{flex:none;color:var(--gold-soft)}
+.summary small{display:block;color:var(--muted);font-size:15px;line-height:1.4}
+#pick .tick{gap:12px;min-height:48px;cursor:pointer}
+#pick .tick input{flex:none;width:26px;height:26px;margin:0;accent-color:var(--gold)}
+#pick .tick:has(:disabled){opacity:.45;cursor:default}
+.pick-foot{display:flex;flex-wrap:wrap;gap:10px}
+#pickCount{flex:1 0 100%;text-align:center;font-size:16px;color:var(--gold-soft)}
+#pick .pick-foot .btn{flex:2 1 0;width:auto}
+#pick .pick-foot .ghost{flex:1 1 0;min-height:60px}
+#pick .btn:disabled{opacity:.4;cursor:default}
 .inside{margin:12px 0 4px;padding:0;list-style:none}
 .inside li{padding:10px 4px;border-top:1px solid var(--line);font-size:16px;line-height:1.4}
 .field [aria-invalid]{border-color:#ffb4a2;box-shadow:0 0 0 1px #ffb4a2}

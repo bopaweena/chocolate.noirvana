@@ -1,10 +1,10 @@
 /* Noirvana — EN/TH switcher + reveal-on-scroll. All copy is draft: edit here. */
 const T = {
   en: {
-    "nav.chapters":"Process","nav.products":"Products","nav.story":"Our Story","nav.contact":"Follow",
+    "nav.chapters":"Process","nav.shop":"Shop","nav.story":"Our Story","nav.contact":"Follow",
     "hero.title":"The taste of\na life well lived",
-    "hero.sub":"Experience dark chocolate as nature intended. 100% free of added sugar and preservative chemicals. Sweetness only from dried fruits. Crafted in small batches weekly.",
-    "hero.cta":"See our products",
+    "hero.sub":"Experience dark chocolate as nature intended. Sweetness only from dried fruits. Crafted in small batches weekly.",
+    "hero.cta":"Shop now",
     "ch.eyebrow":"The Process","ch.title":"From bean to bar",
     "ch.intro":"Four steps, each done by hand and with patience. This is how a Noirvana bar comes to be.",
     "ch.label":"Chapter","cta.discover":"Discover",
@@ -12,38 +12,11 @@ const T = {
     "c2.t":"Roast & Winnow","c2.d":"Gentle heat brings out the character of each bean. Winnowing then removes the husk, leaving pure nibs.",
     "c3.t":"Grind & Conch","c3.d":"Nibs are ground into liquor and conched for hours until the texture turns silky and the flavour rounds out.",
     "c4.t":"Temper & Mold","c4.d":"Careful heating and cooling gives the chocolate its snap and shine, before it is poured into the mold.",
+    "shop.eyebrow":"Our shop","shop.title":"Made to be shared",
+    "shop.intro":"Gift boxes, chocolate bars and ceremonial cacao. Order by Friday for Sunday delivery in Bangkok and nearby.",
     "story.eyebrow":"Our story","story.title":"A home kitchen, and a lot of patient experiments",
     "story.text":"Noirvana started as her way of sharing it with our family first — and now, with yours.",
     "story.cta":"Read our story",
-    "pp.title":"Our products",
-    "pp.dc":"Dark chocolate",
-    "pp.dcD":"100% bean-to-bar craft chocolate. No additives. Natural sweetness from dried fruits.",
-    "pp.bar":"Chocolate bars",
-    "pp.barD":"One flavor per bar, 50g",
-    "pp.barP":"฿250",
-    "pp.box":"Chocolate boxes",
-    "pp.box1":"One flavor, 6 pieces · ฿330",
-    "pp.box2":"Top Picks, 6 pieces · ฿350",
-    "pp.box3":"Taste Journey, all 12 flavors · ฿700",
-    "pp.flavors":"Choose from 12 flavors",
-    "pp.l1":"Sweet & easy",
-    "pp.l2":"Fruity & balanced",
-    "pp.l3":"Dark & intense",
-    "pp.cc":"Ceremonial cacao",
-    "pp.ccD":"Unalkalized premium raw cacao for drinking.",
-    "pp.pk":"Cacao packets",
-    "pp.pkD":"5 packets, 50g",
-    "pp.pk1":"Noir, 100% pure dark · ฿250",
-    "pp.pk2":"Variety, 5 flavors · ฿200",
-    "pp.can":"Cacao tin cans",
-    "pp.canD":"100g",
-    "pp.can1":"Noir, 100% pure dark · ฿450",
-    "pp.can2":"Flavored · ฿350",
-    "pp.can3":"Spice, Cinnamon, Strawberry or Coconut Milk",
-    "pp.soon":"Photo coming soon",
-    "pp.pre":"Ready to order?",
-    "pp.preD":"Order by Friday midnight for Sunday delivery in Bangkok and nearby.",
-    "pp.preCta":"Pre-order now",
     "story.page":"My mother's journey",
     "story.p1":"For most of her life, my mother's work was about how people looked. Trained in Paris, she spent decades in luxury fashion design — dressing people so they'd feel confident, feel beautiful, feel good in the way clothes can make someone feel good. It was a career built entirely around the outside.",
     "story.p2":"Then came the years we all stayed home. Like a lot of families, ours got cautious — about what we touched, what we breathed, what we ate. My mother, who had spent her life perfecting how people appeared, found herself instead in the kitchen more, asking a very different question: not how do I look good, but how do I actually feel good — not for a photograph, but in her own body.",
@@ -52,7 +25,7 @@ const T = {
     "story.p5":"She didn't want to keep that discovery to herself. Noirvana started as her way of sharing it with our family first — and now, with yours.",
     "story.quote":"\"Dark chocolate, done right — alongside movement, sunlight, sleep, and real food — I believe it helps. Whether that's true, you'll have to prove it to yourself.\"",
     "story.by":"— Duangta",
-    "foot.follow":"Follow us","foot.explore":"Explore","foot.rights":"All rights reserved.",
+    "foot.follow":"Follow us","foot.explore":"Explore","foot.contact":"Contact us","foot.rights":"All rights reserved.",
     "d.prev":"Previous","d.next":"Next","d.all":"All chapters","d.back":"Back to the process",
     "c1.p":"Great chocolate starts long before the kitchen. We look for cacao that tastes of something, and we buy it with care.",
     "c1.a1.h":"Flavour first","c1.a1.p":"We cup-taste each lot, looking for clear notes and a clean finish, not just the highest score.",
@@ -72,10 +45,10 @@ const T = {
     "c4.a3.h":"Rest and wrap","c4.a3.p":"Bars set slowly, are released, and wrapped by hand."
   },
   th: {
-    "nav.chapters":"กระบวนการ","nav.products":"ผลิตภัณฑ์","nav.story":"เรื่องของเรา","nav.contact":"ติดตาม",
+    "nav.chapters":"กระบวนการ","nav.shop":"ร้านค้า","nav.story":"เรื่องของเรา","nav.contact":"ติดตาม",
     "hero.title":"รสชาติของ\nชีวิตที่งดงาม",
-    "hero.sub":"สัมผัสดาร์กช็อกโกแลตอย่างที่ธรรมชาติตั้งใจ ไม่เติมน้ำตาลและสารกันเสีย 100% หวานจากผลไม้อบแห้งเท่านั้น ทำทีละน้อยทุกสัปดาห์",
-    "hero.cta":"ดูผลิตภัณฑ์ของเรา",
+    "hero.sub":"สัมผัสดาร์กช็อกโกแลตอย่างที่ธรรมชาติตั้งใจ หวานจากผลไม้อบแห้งเท่านั้น ทำทีละน้อยทุกสัปดาห์",
+    "hero.cta":"สั่งซื้อ",
     "ch.eyebrow":"กระบวนการ","ch.title":"จากเมล็ดสู่แท่งช็อกโกแลต",
     "ch.intro":"สี่ขั้นตอน ทำด้วยมือและความอดทนในทุกขั้น นี่คือที่มาของช็อกโกแลต Noirvana หนึ่งแท่ง",
     "ch.label":"บทที่","cta.discover":"ดูเพิ่มเติม",
@@ -83,38 +56,11 @@ const T = {
     "c2.t":"คั่วและฝัดเปลือก","c2.d":"ความร้อนที่พอดีช่วยดึงเอกลักษณ์ของแต่ละเมล็ดออกมา จากนั้นฝัดเปลือกออก เหลือเพียงนิบล้วน ๆ",
     "c3.t":"บดและคอนช์","c3.d":"นิบถูกบดเป็นเนื้อโกโก้ แล้วคอนช์นานหลายชั่วโมงจนเนื้อสัมผัสนุ่มลื่นและรสชาติกลมกล่อม",
     "c4.t":"เทมเปอร์และหล่อแบบ","c4.d":"การควบคุมอุณหภูมิอย่างพิถีพิถันทำให้ช็อกโกแลตหักได้เสียงกรอบและเป็นมันเงา ก่อนเทลงแม่พิมพ์",
+    "shop.eyebrow":"ร้านของเรา","shop.title":"ทำมาเพื่อแบ่งปัน",
+    "shop.intro":"กล่องของขวัญ ช็อกโกแลตบาร์ และเซเรโมเนียลคาเคา สั่งภายในวันศุกร์ จัดส่งวันอาทิตย์ ในกรุงเทพฯ และปริมณฑล",
     "story.eyebrow":"เรื่องของเรา","story.title":"จากครัวที่บ้าน และการทดลองอย่างอดทน",
     "story.text":"Noirvana เริ่มต้นจากความตั้งใจที่จะแบ่งปันสิ่งนี้กับครอบครัวของเราก่อน และตอนนี้ กับครอบครัวของคุณ",
     "story.cta":"อ่านเรื่องราวของเรา",
-    "pp.title":"ผลิตภัณฑ์ของเรา",
-    "pp.dc":"ดาร์กช็อกโกแลต",
-    "pp.dcD":"ดาร์คช็อกโกแลตแฮนด์คราฟต์ 100% ไร้น้ำตาลทราย ความหวานธรรมชาติจากผลไม้",
-    "pp.bar":"ช็อกโกแลตบาร์",
-    "pp.barD":"บาร์ละหนึ่งรสชาติ 50g",
-    "pp.barP":"฿250",
-    "pp.box":"ช็อกโกแลตกล่อง",
-    "pp.box1":"รสเดียว 6 ชิ้น · ฿330",
-    "pp.box2":"กล่องรวมรสยอดนิยม 6 ชิ้น · ฿350",
-    "pp.box3":"กล่องการเดินทางของรสชาติ ครบ 12 รส · ฿700",
-    "pp.flavors":"เลือกได้ 12 รสชาติ",
-    "pp.l1":"ทานง่าย หวานฉ่ำ",
-    "pp.l2":"เปรี้ยวอมหวานนุ่มนวล",
-    "pp.l3":"เข้มข้น",
-    "pp.cc":"เซเรโมเนียลคาเคา",
-    "pp.ccD":"โกโก้ดิบบริสุทธิ์สำหรับชงดื่ม ชนิดไม่ผ่านกระบวนการสกัดด่าง",
-    "pp.pk":"คาเคาแบบซองพกพา",
-    "pp.pkD":"5 ซอง 50g",
-    "pp.pk1":"Noir ดาร์ก 100% · ฿250",
-    "pp.pk2":"รวม 5 รส · ฿200",
-    "pp.can":"คาเคาแบบกระป๋องเหล็ก",
-    "pp.canD":"100g",
-    "pp.can1":"Noir ดาร์ก 100% · ฿450",
-    "pp.can2":"แต่งรส · ฿350",
-    "pp.can3":"เครื่องเทศ อบเชย สตรอว์เบอร์รี หรือกะทิ",
-    "pp.soon":"รูปภาพเร็ว ๆ นี้",
-    "pp.pre":"พร้อมสั่งแล้วใช่ไหม",
-    "pp.preD":"สั่งภายในวันศุกร์เที่ยงคืน จัดส่งวันอาทิตย์ ในกรุงเทพฯ และปริมณฑล",
-    "pp.preCta":"สั่งพรีออเดอร์",
     "story.page":"เส้นทางของคุณแม่",
     "story.p1":"เกือบตลอดชีวิตของคุณแม่ งานของเธอคือการทำให้คนอื่นดูดีจากภายนอก เธอเรียนจบด้านการออกแบบเสื้อผ้าจากปารีส และใช้เวลาหลายสิบปีในวงการแฟชั่นระดับหรู ออกแบบเสื้อผ้าเพื่อให้ผู้คนรู้สึกมั่นใจ รู้สึกสวยงาม รู้สึก \"ดี\" ในแบบที่เสื้อผ้าดีๆ จะทำให้ใครสักคนรู้สึกได้ นั่นคืออาชีพที่สร้างขึ้นจากภายนอกทั้งหมด",
     "story.p2":"แล้วก็มาถึงช่วงเวลาที่พวกเราทุกคนต้องอยู่บ้าน เหมือนหลายๆ ครอบครัว เราเริ่มระมัดระวังมากขึ้น — กับสิ่งที่เราสัมผัส สิ่งที่เราหายใจ และสิ่งที่เรากิน คุณแม่ผู้ใช้ชีวิตทั้งชีวิตเพื่อทำให้คนอื่นดูดีจากภายนอก กลับพบว่าตัวเองอยู่ในครัวมากขึ้น พร้อมกับคำถามที่ต่างออกไปโดยสิ้นเชิง ไม่ใช่ทำอย่างไรให้ดูดี แต่ทำอย่างไรให้รู้สึกดีจริงๆ — ไม่ใช่เพื่อภาพถ่าย แต่เพื่อร่างกายของเธอเอง",
@@ -123,7 +69,7 @@ const T = {
     "story.p5":"เธอไม่อยากเก็บการค้นพบนี้ไว้คนเดียว Noirvana เริ่มต้นจากความตั้งใจที่จะแบ่งปันสิ่งนี้กับครอบครัวของเราก่อน และตอนนี้ กับครอบครัวของคุณ",
     "story.quote":"\"ดาร์กช็อกโกแลตแท้ๆ ในปริมาณที่พอดี ร่วมกับการออกกำลังกาย รับแสงแดด นอนหลับให้เพียงพอ และเลือกทานอาหารที่มีประโยชน์ ตาเชื่อว่าช่วยได้จริงนะคะ ส่วนจะจริงหรือไม่อย่างไร คงต้องรอพิสูจน์ด้วยตัวเองนะคะ\"",
     "story.by":"— ตา",
-    "foot.follow":"ติดตามเรา","foot.explore":"สำรวจ","foot.rights":"สงวนลิขสิทธิ์",
+    "foot.follow":"ติดตามเรา","foot.explore":"สำรวจ","foot.contact":"ติดต่อเรา","foot.rights":"สงวนลิขสิทธิ์",
     "d.prev":"ก่อนหน้า","d.next":"ถัดไป","d.all":"ทุกบท","d.back":"กลับไปหน้ากระบวนการ",
     "c1.p":"ช็อกโกแลตที่ดีเริ่มต้นนานก่อนเข้าครัว เราหาโกโก้ที่มีรสชาติชัดเจน และเลือกซื้ออย่างใส่ใจ",
     "c1.a1.h":"รสชาติมาก่อน","c1.a1.p":"เราชิมทุกล็อต มองหาโน้ตรสที่ชัดและหางรสที่สะอาด ไม่ใช่แค่คะแนนสูงสุด",
@@ -170,4 +116,45 @@ if(layers.length && !matchMedia("(prefers-reduced-motion: reduce)").matches){
   }); };
   const queue = () => { if(!queued){ queued = true; requestAnimationFrame(move); } };
   addEventListener("scroll", queue, {passive:true}); addEventListener("resize", queue); move();
+}
+
+// phone menu
+const menuBtn = document.querySelector(".menu-btn"), menu = document.getElementById("menu");
+if(menuBtn){
+  const show = on => { menuBtn.setAttribute("aria-expanded", String(on)); menu.classList.toggle("open", on); };
+  menuBtn.addEventListener("click", () => show(!menu.classList.contains("open")));
+  document.addEventListener("click", e => { if(!menuBtn.contains(e.target) && (e.target.closest("#menu a") || !menu.contains(e.target))) show(false); });
+  document.addEventListener("keydown", e => { if(e.key === "Escape" && menu.classList.contains("open")){ show(false); menuBtn.focus(); } });
+}
+
+// home page photo slider and enlarged view
+const track = document.querySelector(".shots-track");
+if(track){
+  const arrows = [...document.querySelectorAll(".shots-nav")];
+  const wide = matchMedia("(min-width:620px)");
+  // wide screens: start with a photo cut off evenly at both edges, the first one on the left
+  let touched = false;
+  const bleed = () => {
+    if(touched || !wide.matches) return;
+    const items = [...track.children], mid = li => li.offsetLeft - items[0].offsetLeft + li.offsetWidth / 2 - track.clientWidth / 2;
+    const at = items.find(li => mid(li) >= 100);
+    if(at) track.scrollLeft = mid(at);
+  };
+  ["pointerdown","wheel","keydown"].forEach(t => track.addEventListener(t, () => touched = true, {passive:true}));
+  arrows.forEach(b => b.addEventListener("click", () => touched = true));
+  bleed(); addEventListener("resize", bleed);
+  const sync = () => {
+    arrows[0].disabled = track.scrollLeft < 4;
+    arrows[1].disabled = track.scrollLeft > track.scrollWidth - track.clientWidth - 4;
+  };
+  arrows.forEach(b => b.addEventListener("click", () => track.scrollBy({left: Number(b.dataset.slide) * (wide.matches ? track.firstElementChild.offsetWidth + parseFloat(getComputedStyle(track).columnGap) : track.clientWidth), behavior:"smooth"})));
+  track.addEventListener("scroll", sync, {passive:true}); addEventListener("resize", sync); sync();
+
+  const box = document.getElementById("shot"), big = document.getElementById("shotImg");
+  track.addEventListener("click", e => {
+    const b = e.target.closest("[data-shot]"); if(!b) return;
+    big.src = b.dataset.shot; big.alt = b.firstElementChild.alt; box.showModal();
+  });
+  // a tap anywhere outside the photo closes it, as does the X
+  box.addEventListener("click", e => { if(e.target !== big) box.close(); });
 }

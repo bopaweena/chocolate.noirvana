@@ -5,17 +5,17 @@ const DELIVERY = 100;
 
 const S = {
 en:{
- eyebrow:"Pre-order", title:"Order our chocolate", lead:"Choose what you like, then send your order to us on LINE.",
+ eyebrow:"Shop", title:"Order our chocolate", lead:"Choose what you like, then send your order to us on LINE.",
  s1:"Order by Friday midnight", s2:"We make it on Saturday", s3:"Delivered on Sunday", next:"Next delivery: ",
- area:"Bangkok and nearby only. Motorbike delivery ฿100.",
- sets:"Gift box sets", tap:"Tap a photo to see it bigger.", see:"See photo", close:"Close", sample:"Sample photo. The real product may look different.", top:"Noirvana Top Picks", topD:"6 pieces, 66g. Our 6 best-selling flavors.",
- journey:"Taste Journey", journeyD:"12 pieces, 132g. All 12 flavors.",
- sig:"Signature Collection", sigD:"3 chocolate bars, 1 Top Picks box and 1 Variety cacao pack.", pick:"Choose bar", set:"Set", choose:"Choose a flavor",
- single:"Single-flavor bars & boxes", chooseT:"Choose your flavor", barN:"Bar, 50g", boxN:"Box of 6, 66g", bar:"Bar", box:"Box",
+ area:"Bangkok and nearby only.",
+ sets:"Gift box sets", setsD:"A curation of products and flavors we'd like you to try.", singleD:"100% bean-to-bar craft chocolate. No additives. Natural sweetness from dried fruits.", top:"Top Picks", topD:"6 pieces, 66g\nOur 6 best-selling flavors.",
+ journey:"Taste Journey", journeyD:"12 pieces, 132g\nAll 12 flavors.",
+ sig:"Signature Collection", sigD:"3x chocolate bars with flavors of your choice, 1x top picks gift box set, and 1x ceremonial cacao variety pack", pick:"Choose bar", set:"Set", choose:"Choose a flavor", flav:"Choose from flavors", done:"Done", add:"Add", added:"Added to cart", sel:"Select flavor",
+ single:"Single-flavor bars & boxes", chooseT:"Choose your flavor", barN:"Bar, 50g", boxN:"Box of 6, 66g", bar:"Bar", box:"Box", barD:"50g", boxD:"6 pieces, 66g",
  l1:"Sweet & easy", l2:"Fruity & balanced", l3:"Dark & intense", scale:"Sweetest first, darkest last. Sweetness comes from dried fruit.", noir:"No sugar, no fruit",
  cacao:"Ceremonial cacao", cacaoD:"Unalkalized raw cacao for drinking.",
- pn:"Pack, Noir (100% pure dark)", pnD:"5 packets, 50g", pv:"Pack, Variety", pvD:"5 flavors, 50g", cn:"Can, Noir (100% pure dark)", cnD:"100g",
- cf:"Can, flavored", spice:"Spice", cinnamon:"Cinnamon", strawberry:"Strawberry", coconut:"Coconut Milk",
+ pack:"Ceremonial Cacao - Pack", packD:"5 packets, 50g", can:"Ceremonial Cacao - Can", canD:"100g",
+ noirN:"Noir", variety:"Variety", pure:"100% pure dark", five:"5 flavors", spice:"Spice", cinnamon:"Cinnamon", strawberry:"Strawberry", coconut:"Coconut Milk",
  details:"Delivery details", name:"Your name", phone:"Your phone number", address:"Delivery address", gift:"This is a gift for someone else",
  rname:"Recipient's name", rphone:"Recipient's phone number", raddress:"Recipient's address", note:"Message for the note card",
  summary:"Your order", empty:"Nothing chosen yet.", subtotal:"Chocolate and cacao", delivery:"Delivery", total:"Total",
@@ -26,17 +26,17 @@ en:{
  review:"Review order", item:"item", itemsN:"items",
  hello:"Hello Noirvana, I would like to pre-order:", mGift:"GIFT to", mNote:"Note card", mFrom:"Ordered by", mTo:"Deliver to", mDate:"Delivery"},
 th:{
- eyebrow:"พรีออเดอร์", title:"สั่งช็อกโกแลตของเรา", lead:"เลือกสินค้าที่ชอบ แล้วส่งรายการสั่งซื้อให้เราทาง LINE",
+ eyebrow:"ร้านค้า", title:"สั่งช็อกโกแลตของเรา", lead:"เลือกสินค้าที่ชอบ แล้วส่งรายการสั่งซื้อให้เราทาง LINE",
  s1:"สั่งภายในวันศุกร์ เที่ยงคืน", s2:"เราทำในวันเสาร์", s3:"จัดส่งวันอาทิตย์", next:"รอบส่งถัดไป: ",
- area:"ส่งเฉพาะกรุงเทพฯ และปริมณฑล ค่าส่งมอเตอร์ไซค์ ฿100",
- sets:"กล่องรวมรส", tap:"แตะที่รูปเพื่อดูภาพใหญ่", see:"ดูรูป", close:"ปิด", sample:"ภาพตัวอย่าง สินค้าจริงอาจต่างจากในรูป", top:"กล่องรวมรสยอดนิยม", topD:"6 ชิ้น 66g รสขายดี 6 รส",
- journey:"กล่องการเดินทางของรสชาติ", journeyD:"12 ชิ้น 132g ครบทั้ง 12 รส",
- sig:"ซิกเนเจอร์คอลเลกชัน", sigD:"ช็อกโกแลตบาร์ 3 แท่ง กล่องรสยอดนิยม 1 กล่อง และคาเคาแพ็กรวมรส 1 แพ็ก", pick:"เลือกแท่งที่", set:"ชุดที่", choose:"เลือกรสชาติ",
- single:"บาร์และกล่องรสเดียว", chooseT:"เลือกรสชาติของคุณ", barN:"บาร์ 50g", boxN:"กล่อง 6 ชิ้น 66g", bar:"บาร์", box:"กล่อง",
+ area:"ส่งเฉพาะกรุงเทพฯ และปริมณฑล",
+ sets:"กล่องรวมรส", setsD:"สินค้าและรสชาติที่เราคัดสรรมาเชิญชวนให้ลอง", singleD:"ดาร์กช็อกโกแลตแฮนด์คราฟต์ 100% ไร้น้ำตาลทราย ความหวานธรรมชาติจากผลไม้", top:"กล่องรวมรสยอดนิยม", topD:"6 ชิ้น 66g\nรสขายดี 6 รส",
+ journey:"กล่องการเดินทางของรสชาติ", journeyD:"12 ชิ้น 132g\nครบทั้ง 12 รส",
+ sig:"ซิกเนเจอร์คอลเลกชัน", sigD:"ช็อกโกแลตบาร์ 3 แท่ง เลือกรสได้ กล่องรสยอดนิยม 1 กล่อง และคาเคาแพ็กรวมรส 1 แพ็ก", pick:"เลือกแท่งที่", set:"ชุดที่", choose:"เลือกรสชาติ", flav:"เลือกจากรสชาติ", done:"เสร็จแล้ว", add:"เพิ่ม", added:"เพิ่มลงตะกร้าแล้ว", sel:"เลือกรส",
+ single:"บาร์และกล่องรสเดียว", chooseT:"เลือกรสชาติของคุณ", barN:"บาร์ 50g", boxN:"กล่อง 6 ชิ้น 66g", bar:"บาร์", box:"กล่อง", barD:"50g", boxD:"6 ชิ้น 66g",
  l1:"ทานง่าย หวานฉ่ำ", l2:"เปรี้ยวอมหวานนุ่มนวล", l3:"เข้มข้น", scale:"เรียงจากหวานที่สุดไปเข้มที่สุด ความหวานมาจากผลไม้อบแห้ง", noir:"ไม่มีน้ำตาล ไม่มีผลไม้",
  cacao:"เซเรโมเนียลคาเคา", cacaoD:"คาเคาดิบสำหรับชงดื่ม ไม่ผ่านกระบวนการสกัดด่าง",
- pn:"แพ็กซอง Noir (ดาร์ก 100%)", pnD:"5 ซอง 50g", pv:"แพ็กซองรวมรส", pvD:"5 รส 50g", cn:"กระป๋อง Noir (ดาร์ก 100%)", cnD:"100g",
- cf:"กระป๋องแต่งรส", spice:"เครื่องเทศ", cinnamon:"อบเชย", strawberry:"สตรอว์เบอร์รี", coconut:"กะทิ",
+ pack:"เซเรโมเนียลคาเคา - แพ็กซอง", packD:"5 ซอง 50g", can:"เซเรโมเนียลคาเคา - กระป๋อง", canD:"100g",
+ noirN:"Noir", variety:"รวมรส", pure:"ดาร์กแท้ 100%", five:"5 รส", spice:"เครื่องเทศ", cinnamon:"อบเชย", strawberry:"สตรอว์เบอร์รี", coconut:"กะทิ",
  details:"ข้อมูลจัดส่ง", name:"ชื่อของคุณ", phone:"เบอร์โทรของคุณ", address:"ที่อยู่จัดส่ง", gift:"ส่งเป็นของขวัญให้คนอื่น",
  rname:"ชื่อผู้รับ", rphone:"เบอร์โทรผู้รับ", raddress:"ที่อยู่ผู้รับ", note:"ข้อความในการ์ด",
  summary:"รายการของคุณ", empty:"ยังไม่ได้เลือกสินค้า", subtotal:"ค่าสินค้า", delivery:"ค่าส่ง", total:"รวมทั้งหมด",
@@ -52,26 +52,15 @@ const FLAVORS = [ // [code, menu name, level]
  ["12","Date & Almond",1],["11","Banana & Almond",1],["10","Mango & Mung Bean",1],["09","Longan & Almond",1],
  ["08","Peach & Almond",2],["07","Apricot & Almond",2],["06","Strawberry & Almond",2],["05","Cranberry & Almond",2],
  ["04","Blueberry & Watermelon Seed",3],["03","Fig & Almond",3],["02","Tamarind & Almond",3],["01","Noir (100% Pure Dark)",3]];
-const ICONS = {
- "12":'<ellipse cx="15" cy="18" rx="6.5" ry="11" transform="rotate(28 15 18)"/><path d="M20 8l3-4M12 14c-1 3-1 6 0 9"/><path d="M38 7c4 4 7 9 6 14-1 6-11 6-12 0-1-5 2-10 6-14Z"/><path d="M38 12c1 4 1 8 0 11"/>',
- "11":'<path d="M6 6c-1 13 8 21 22 17-3 6-10 8-16 5C5 24 3 15 6 6ZM6 6V3M9 11c1 7 7 12 14 13"/><path d="M38 7c4 4 7 9 6 14-1 6-11 6-12 0-1-5 2-10 6-14Z"/><path d="M38 12c1 4 1 8 0 11"/>',
- "10":'<path d="M19 8c8 1 10 11 4 17-6 6-19 6-20-1 0-4 4-5 7-8s3-9 9-8Z"/><ellipse cx="35" cy="12" rx="4" ry="6" transform="rotate(30 35 12)"/><ellipse cx="41" cy="23" rx="4" ry="6" transform="rotate(30 41 23)"/><path d="M34 10l2 4M40 21l2 4"/>',
- "09":'<circle cx="11" cy="21" r="7.5"/><circle cx="23" cy="16" r="7.5"/><path d="M11 13.5C12 8 15 6 18 4M23 8.5C21 6 20 5 18 4M18 4V1"/><path d="M38 7c4 4 7 9 6 14-1 6-11 6-12 0-1-5 2-10 6-14Z"/><path d="M38 12c1 4 1 8 0 11"/>',
- "08":'<path d="M15 9C7 5 3 12 4 18c1 7 7 12 11 11 4 1 11-4 12-11s-4-13-12-9ZM15 9c4 5 4 13 0 20M15 9V5M16 6c3-4 8-4 10-2-2 4-7 5-10 2"/><path d="M38 7c4 4 7 9 6 14-1 6-11 6-12 0-1-5 2-10 6-14Z"/><path d="M38 12c1 4 1 8 0 11"/>',
- "07":'<ellipse cx="15" cy="18" rx="10" ry="11"/><path d="M15 7c-5 6-5 16 0 22M15 7c0-2 1-4 3-5"/><path d="M38 7c4 4 7 9 6 14-1 6-11 6-12 0-1-5 2-10 6-14Z"/><path d="M38 12c1 4 1 8 0 11"/>',
- "06":'<path d="M15 29C7 24 3 17 5 12c2-4 7-3 10-2 3-1 8-2 10 2 2 5-2 12-10 17ZM15 10V4M15 10l-7-5M15 10l7-5"/><path d="M10 16v1M20 16v1M15 19v1M12 23v1M18 23v1"/><path d="M38 7c4 4 7 9 6 14-1 6-11 6-12 0-1-5 2-10 6-14Z"/><path d="M38 12c1 4 1 8 0 11"/>',
- "05":'<circle cx="9" cy="21" r="6"/><circle cx="21" cy="22" r="6"/><circle cx="16" cy="11" r="6"/><path d="M16 5c0-2 2-3 4-4"/><path d="M38 7c4 4 7 9 6 14-1 6-11 6-12 0-1-5 2-10 6-14Z"/><path d="M38 12c1 4 1 8 0 11"/>',
- "04":'<circle cx="10" cy="11" r="8"/><circle cx="18" cy="23" r="7"/><path d="M7 9l3 1 3-1M10 10V7M15 21l3 1 3-1M18 22v-3"/><path d="M37 3c4 5 5 9 0 11-5-2-4-6 0-11ZM40 17c4 5 5 9 0 11-5-2-4-6 0-11Z"/>',
- "03":'<path d="M15 6c0 6-11 9-11 16 0 5 5 8 11 8s11-3 11-8c0-7-11-10-11-16ZM15 6l2-4M15 12c-3 5-5 9-4 16M15 12c3 5 5 9 4 16"/><path d="M38 7c4 4 7 9 6 14-1 6-11 6-12 0-1-5 2-10 6-14Z"/><path d="M38 12c1 4 1 8 0 11"/>',
- "02":'<path d="M3 9c1-5 7-5 9-1 1 3 4 3 6 4 3 0 7 1 7 5 4 2 5 8 0 10-4 2-7-1-8-4-2-2-5-1-7-4-1-2-2-3-4-4-2-1-3-3-3-6ZM4 7L2 3"/><path d="M38 7c4 4 7 9 6 14-1 6-11 6-12 0-1-5 2-10 6-14Z"/><path d="M38 12c1 4 1 8 0 11"/>',
- "01":'<g transform="translate(8 0)"><path d="M16 3c8 5 11 12 9 18-2 6-6 9-9 10-3-1-7-4-9-10-2-6 1-13 9-18ZM16 3V1M16 3v28M16 3c-5 8-5 19 0 28M16 3c5 8 5 19 0 28"/></g>',
-};
-const icon = c => `<svg class="ficon" viewBox="0 0 48 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[c]}</svg>`;
-const PHOTOS = {top:"assets/img/pieces.jpg", journey:"assets/img/cross-section.jpg", sig:"assets/img/bars.jpg", bar:"assets/img/bars.jpg", box:"assets/img/pieces.jpg",
- pn:"assets/img/cacao-sample.jpg", pv:"assets/img/cacao-sample.jpg", cn:"assets/img/cacao-sample.jpg", cf:"assets/img/cacao-sample.jpg"};
+const PHOTOS = {top:"assets/img/pieces.jpg", journey:"assets/img/journey-box.jpg", sig:"assets/img/signature.jpg", bar:"assets/img/bars.jpg", box:"assets/img/pieces.jpg",
+ pack:"assets/img/cacao-pack.jpg", can:"assets/img/cacao-can.jpg"};
 const CANS = ["spice","cinnamon","strawberry","coconut"];
+// cacao cards: each opens a popup listing its choices
+const CACAO = {pack:["pn","pv"], can:["cn",...CANS.map(k=>"cf_"+k)]};
 
-const qty = {}, sigBars = [], opened = new Set();
+const qty = {}, sigBars = [];
+let openId = null, openTimer;   // item whose button is expanded into − count +
+let picking = null;   // which flavor popup is open: "bar", "box", "pack" or "can"
 const $ = s => document.querySelector(s);
 const t = k => S[lang()][k];
 const lang = () => document.documentElement.lang === "th" ? "th" : "en";
@@ -80,37 +69,71 @@ const baht = n => "฿" + n.toLocaleString("en-US");
 // every orderable line: id -> {price, label()}
 const P = {
  top:{price:350,label:()=>t("top")}, journey:{price:700,label:()=>t("journey")}, sig:{price:1300,label:()=>t("sig")},
- pn:{price:250,label:()=>t("cacao")+": "+t("pn")}, pv:{price:200,label:()=>t("cacao")+": "+t("pv")}, cn:{price:450,label:()=>t("cacao")+": "+t("cn")}};
+ pn:{price:250,label:()=>t("pack")+", "+t("noirN")}, pv:{price:200,label:()=>t("pack")+", "+t("variety")}, cn:{price:450,label:()=>t("can")+", "+t("noirN")}};
 FLAVORS.forEach(([c,n])=>{
  P["bar"+c]={price:250,label:()=>`${t("bar")} #${c} ${n}`};
  P["box"+c]={price:330,label:()=>`${t("box")} #${c} ${n}`};
 });
-CANS.forEach(k=>P["cf_"+k]={price:350,label:()=>`${t("cacao")}: ${t("cf")}, ${t(k)}`});
+CANS.forEach(k=>P["cf_"+k]={price:350,label:()=>`${t("can")}, ${t(k)}`});
 
-const stepper = (id, caption) => `<div class="step">${caption?`<span class="cap">${caption}</span>`:""}
+const stepper = id => `<div class="step">
  <button type="button" data-id="${id}" data-d="-1" aria-label="- ${P[id].label()}">−</button>
  <output data-q="${id}">${qty[id]||0}</output>
  <button type="button" data-id="${id}" data-d="1" aria-label="+ ${P[id].label()}">+</button></div>`;
-const setLine = (id, desc) => `<div class="o-set">
- <button type="button" class="thumb" data-photo="${id}" aria-label="${t("see")}: ${t(id)}"><img src="${PHOTOS[id]}" alt=""></button>
- <h3>${t(id)}</h3><p>${desc}</p><b>${baht(P[id].price)}</b>${stepper(id)}</div>`;
+// round button on the photo: adds one item, or opens the flavor popup for a group
+const groupIds = g => CACAO[g] || FLAVORS.map(f=>g+f[0]);
+const media = (id, name=id, attr=`data-add="${id}"`) => `<div class="media">
+ <div class="thumb"><img src="${PHOTOS[id]}" alt="${t(name)}"></div>
+ <div class="slot" ${attr} data-name="${name}"></div></div>`;
+const setLine = (id, desc, cls="") => `<div class="card ${cls}">${media(id)}
+ <h3>${t(id)}</h3><p>${desc}</p><b>${baht(P[id].price)}</b></div>`;
 const dots = n => `<span class="dots" aria-hidden="true">${[1,2,3].map(i=>`<i class="${i<=n?"on":""}"></i>`).join("")}</span>`;
 
 function renderMenu(){
- $("#sets").innerHTML = setLine("top",t("topD")) + setLine("journey",t("journeyD")) + setLine("sig",t("sigD")) + `<div id="sigpick"></div>`;
- // read-only: quantities are chosen per flavor below
- $("#singles").innerHTML = [["bar","barN",250],["box","boxN",330]].map(([id,name,price])=>`<div class="single">
-   <button type="button" class="thumb" data-photo="${id}" data-name="${name}" aria-label="${t("see")}: ${t(name)}"><img src="${PHOTOS[id]}" alt=""></button>
-   <div><h3>${t(name)}</h3><b>${baht(price)}</b></div></div>`).join("");
- $("#flavors").innerHTML = [1,2,3].map(l=>`<div class="level"><h3>${t("l"+l)} ${dots(l)}</h3>` +
-   FLAVORS.filter(f=>f[2]===l).map(([c,n])=>`<details class="flavor" data-c="${c}" ${opened.has(c)?"open":""}>
-     <summary><span class="code">${c}</span>${icon(c)}<span class="fname">${n}${c==="01"?`<small>${t("noir")}</small>`:""}<em data-picked="${c}"></em></span><span class="caret" aria-hidden="true"></span></summary>
-     <div class="pair">${stepper("bar"+c,t("bar")+" ฿250")}${stepper("box"+c,t("box")+" ฿330")}</div></details>`).join("") + `</div>`).join("");
- $("#cacao").innerHTML = setLine("pn",t("pnD")) + setLine("pv",t("pvD")) + setLine("cn",t("cnD")) +
-   `<div class="can-row"><button type="button" class="thumb" data-photo="cf" aria-label="${t("see")}: ${t("cf")}"><img src="${PHOTOS.cf}" alt=""></button><details class="flavor cans" data-c="cans" ${opened.has("cans")?"open":""}>
-     <summary><span class="fname"><strong>${t("cf")}</strong><small>100g · ฿350</small><em data-picked="cans"></em></span><span class="caret" aria-hidden="true"></span></summary>
-     <div class="cans-list">${CANS.map(k=>`<div class="o-item slim"><div><h3>${t(k)}</h3></div>${stepper("cf_"+k)}</div>`).join("")}</div></details></div>`;
+ $("#sets").innerHTML = setLine("top",t("topD")) + setLine("journey",t("journeyD")) + setLine("sig",t("sigD"),"wide") + `<div id="sigpick"></div>`;
+ $("#singles").innerHTML = [["bar","barN",250],["box","boxN",330]].map(([id,name,price])=>`<div class="card">${media(id,name,`data-pick="${id}" aria-haspopup="dialog"`)}
+   <h3>${t(id)}</h3><p>${t(id+"D")}</p><b>${baht(price)}</b></div>`).join("");
+ $("#cacao").innerHTML = Object.entries(CACAO).map(([g,ids])=>{
+   const prices = ids.map(id=>P[id].price), lo = Math.min(...prices), hi = Math.max(...prices);
+   return `<div class="card">${media(g,g,`data-pick="${g}" aria-haspopup="dialog"`)}<h3>${t(g)}</h3><p>${t(g+"D")}</p><b>${baht(lo)}-${hi.toLocaleString("en-US")}</b></div>`;
+ }).join("");
+ if(picking) renderPick();
  renderSig();
+}
+const cacaoName = id => id==="pv" ? t("variety") : id.startsWith("cf_") ? t(id.slice(3)) : t("noirN");
+const cacaoNote = id => (id==="pv" ? t("five")+" · " : id.startsWith("cf_") ? "" : t("pure")+" · ") + baht(P[id].price);
+function renderPick(){
+ const g = picking, cacao = CACAO[g];
+ $("#pickTitle").textContent = cacao ? t("flav") : `${t(g==="bar"?"barN":"boxN")} · ${baht(g==="bar"?250:330)}`;
+ $("#pickHint").textContent = cacao ? `${t(g)} · ${t(g+"D")}` : t("scale");
+ $("#pickList").innerHTML = cacao
+  ? cacao.map(id=>`<div class="row"><span class="fname">${cacaoName(id)}<small>${cacaoNote(id)}</small></span>${stepper(id)}</div>`).join("")
+  : [1,2,3].map(l=>`<div class="level"><h3>${t("l"+l)} ${dots(l)}</h3>` +
+      FLAVORS.filter(f=>f[2]===l).map(([c,n])=>`<div class="row"><span class="code">${c}</span><span class="fname">${n}${c==="01"?`<small>${t("noir")}</small>`:""}</span>${stepper(g+c)}</div>`).join("") + `</div>`).join("");
+}
+const PLUS = `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>`;
+function renderFabs(){
+ document.querySelectorAll(".slot").forEach(slot=>{
+  const g = slot.dataset.pick, id = slot.dataset.add, name = t(slot.dataset.name);
+  const n = g ? groupIds(g).reduce((s,k)=>s+(qty[k]||0),0) : (qty[id]||0);
+  const label = `${t("add")}: ${name}${n?` (${n})`:""}`;
+  const html = !g && openId===id && n ? stepper(id)
+   : `<button type="button" class="fab${n?" has":""}" ${g?`data-open="${g}" aria-haspopup="dialog"`:`data-fab="${id}"`} aria-label="${label}">${n||PLUS}</button>`;
+  // only redraw what changed, so other buttons don't animate again
+  if(slot.dataset.html !== html){ slot.innerHTML = html; slot.dataset.html = html; }
+  else if(slot.querySelector("output")) slot.querySelector("output").textContent = n;
+ });
+}
+// the expanded stepper closes by itself after a few seconds without a tap
+function expand(id){
+ openId = id; clearTimeout(openTimer);
+ if(id) openTimer = setTimeout(()=>expand(null), 4000);
+ renderFabs();
+}
+let toastTimer;
+function toast(text){
+ const el = $("#toast"); el.textContent = text; el.classList.add("show");
+ clearTimeout(toastTimer); toastTimer = setTimeout(()=>el.classList.remove("show"), 2200);
 }
 function renderSig(){
  const n = qty.sig||0; sigBars.length = n*3;
@@ -132,12 +155,10 @@ function deliveryDate(){
 
 function renderSummary(){
  const ids = chosen(), sub = subtotal(), n = count();
- $("#summary").innerHTML = ids.length ? ids.map(id=>`<li><span>${qty[id]} × ${P[id].label()}</span><span>${baht(P[id].price*qty[id])}</span></li>`).join("") +
+ $("#summary").innerHTML = ids.length ? ids.map(id=>`<li class="line"><span>${P[id].label()}</span>${stepper(id)}<span>${baht(P[id].price*qty[id])}</span></li>`).join("") +
    `<li class="sub"><span>${t("subtotal")}</span><span>${baht(sub)}</span></li><li><span>${t("delivery")}</span><span>${baht(DELIVERY)}</span></li>
     <li class="total"><span>${t("total")}</span><span>${baht(sub+DELIVERY)}</span></li>` : `<li>${t("empty")}</li>`;
- // a closed flavor still shows what was chosen in it
- FLAVORS.forEach(([c])=>{ $(`[data-picked="${c}"]`).textContent = ["bar","box"].filter(k=>qty[k+c]>0).map(k=>`${t(k)} × ${qty[k+c]}`).join(" · "); });
- $('[data-picked="cans"]').textContent = CANS.filter(k=>qty["cf_"+k]>0).map(k=>`${t(k)} × ${qty["cf_"+k]}`).join(" · ");
+ renderFabs();
  $("#bar").hidden = !n;
  $("#barText").textContent = `${n} ${n===1?t("item"):t("itemsN")} · ${baht(sub+DELIVERY)}`;
  $("#date").textContent = t("next") + deliveryDate();
@@ -175,20 +196,40 @@ function check(){
 function renderStatic(){ document.querySelectorAll("[data-o]").forEach(el => el.textContent = t(el.dataset.o)); }
 function renderAll(){ renderStatic(); renderMenu(); renderSummary(); $("#status").textContent=""; }
 
-document.addEventListener("toggle", e=>{ const c = e.target.dataset && e.target.dataset.c; if(c) opened[e.target.open?"add":"delete"](c); }, true);
-document.addEventListener("click", e=>{
- const b = e.target.closest("[data-d]"); if(!b) return;
- const id = b.dataset.id; qty[id] = Math.min(20, Math.max(0,(qty[id]||0)+Number(b.dataset.d)));
- document.querySelector(`[data-q="${id}"]`).textContent = qty[id];
+function change(id, d){
+ const before = qty[id]||0;
+ qty[id] = Math.min(20, Math.max(0, before+d));
+ document.querySelectorAll(`[data-q="${id}"]`).forEach(o => o.textContent = qty[id]);
  if(id==="sig") renderSig();
  $("#status").textContent=""; renderSummary();
+ return qty[id] !== before;
+}
+document.addEventListener("click", e=>{
+ const step = e.target.closest("[data-d]");
+ if(step){
+  const {id, d} = step.dataset, inSummary = !!step.closest("#summary"), slot = step.closest(".slot");
+  change(id, Number(d));
+  if(slot) expand(qty[id] ? id : null);
+  // redrawn parts: put keyboard focus back on the same button
+  const back = inSummary ? document.querySelector(`#summary [data-id="${id}"][data-d="${d}"]`)
+   : slot ? (slot.querySelector(`[data-d="${d}"]`) || slot.querySelector(".fab")) : null;
+  back?.focus({preventScroll:true});
+  return;
+ }
+ const fab = e.target.closest("[data-fab]");
+ if(fab){
+  const id = fab.dataset.fab, slot = fab.closest(".slot");
+  if(!qty[id]){ change(id,1); toast(`${t("added")}: 1 × ${P[id].label()}`); }   // first tap adds one
+  else { expand(id); $("#toast").classList.remove("show"); }                    // next tap opens − count +
+  slot.querySelector("button")?.focus({preventScroll:true});
+  return;
+ }
+ const open = e.target.closest("[data-open]");
+ if(open){ expand(null); picking = open.dataset.open; renderPick(); $("#pick").showModal(); $("#pick").scrollTop = 0; }
 });
 document.addEventListener("change", e=>{ if(e.target.dataset.sig!=null) sigBars[e.target.dataset.sig] = e.target.value; });
-document.addEventListener("click", e=>{
- const b = e.target.closest("[data-photo]"); if(!b) return;
- const id = b.dataset.photo, name = t(b.dataset.name || id); $("#photoImg").src = PHOTOS[id]; $("#photoImg").alt = name; $("#photoName").textContent = name; $("#photo").showModal();
-});
-$("#photo").addEventListener("click", e=>{ if(e.target.id==="photo" || e.target.id==="photoClose") $("#photo").close(); });
+$("#pick").addEventListener("click", e=>{ if(e.target.id==="pick" || e.target.id==="pickClose") $("#pick").close(); });
+$("#pick").addEventListener("close", ()=>{ picking = null; });
 $("#gift").addEventListener("change", e=>{ $("#giftFields").hidden = !e.target.checked; $("#ownAddress").hidden = e.target.checked; });
 $("#send").addEventListener("click", ()=>{ if(check()) location.href = `https://line.me/R/oaMessage/${encodeURIComponent(LINE_ID)}/?${encodeURIComponent(message())}`; });
 $("#copy").addEventListener("click", async ()=>{
@@ -202,3 +243,5 @@ $("#review").addEventListener("click", ()=>$("#checkout").scrollIntoView());
 document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", renderAll));
 renderAll();
 })();
+// keep the date right on a page left open past the Friday cut-off
+setInterval(() => { $("#date").textContent = t("next") + deliveryDate(); }, 60e3);

@@ -8,21 +8,24 @@
 <meta property="og:title" content="Bean sourcing — Noirvana"><meta property="og:description" content="We choose cacao for its flavour first: fruit, flower, nut. Every lot is tasted before it is bought."><meta property="og:image" content="https://noirvana.cc/chocolate/assets/img/bars.jpg">
 <link rel="icon" href="../assets/logo/mark-gold.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500&family=Outfit:wght@400;700&family=Noto+Sans+Thai:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/style.css?v=19">
+<link rel="stylesheet" href="../assets/css/style.css?v=72">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head">
   <a class="logo" href="../index.html" aria-label="Noirvana home"><img src="../assets/logo/mark-gold.png" alt="Noirvana"></a>
   <nav class="nav" aria-label="Main">
-    <a href="../products.html" data-i18n="nav.products">Products</a>
-    <a href="../index.html#process" data-i18n="nav.chapters">Process</a>
-    <a href="../index.html#story" data-i18n="nav.story">Our Story</a>
-    <div class="lang keep" role="group" aria-label="Language"><button data-l="en" aria-pressed="true">EN</button><button data-l="th" aria-pressed="false">TH</button></div>
+    <div class="links" id="menu">
+      <a href="../shop.html" data-i18n="nav.shop">Shop</a>
+      <a href="../index.html#process" data-i18n="nav.chapters">Process</a>
+      <a href="../index.html#story" data-i18n="nav.story">Our Story</a>
+      <div class="lang" role="group" aria-label="Language"><button data-l="en" aria-pressed="true">EN</button><button data-l="th" aria-pressed="false">TH</button></div>
+    </div>
+    <button type="button" class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
   </nav>
 </header>
 <main id="main">
-<section class="c-hero"><img src="../assets/img/bars.jpg" alt="" style="object-position:50% 70%">
+<section class="c-hero"><img src="../assets/img/process-sourcing.jpg" alt="" style="object-position:50% 22%">
   <div><p class="eyebrow"><span data-i18n="ch.label">Chapter</span> I</p><h1 data-i18n="c1.t">Bean sourcing</h1><p data-i18n="c1.p"></p></div>
 </section>
 <section class="c-body"><article class="reveal"><h2 data-i18n="c1.a1.h"></h2><p data-i18n="c1.a1.p"></p></article><article class="reveal"><h2 data-i18n="c1.a2.h"></h2><p data-i18n="c1.a2.p"></p></article><article class="reveal"><h2 data-i18n="c1.a3.h"></h2><p data-i18n="c1.a3.p"></p></article></section>
@@ -34,9 +37,14 @@
 </main>
 <footer class="foot" id="contact">
   <a class="logo" href="../index.html" aria-label="Noirvana home"><img src="../assets/logo/logo-gold.png" alt="Noirvana"></a>
-  <nav aria-label="Footer"><a href="../products.html" data-i18n="nav.products">Products</a><a href="../index.html#process" data-i18n="nav.chapters">Process</a><a href="../index.html#story" data-i18n="nav.story">Our Story</a></nav>
-  <div class="follow"><span data-i18n="foot.follow">Follow us</span><a href="https://www.instagram.com/noirvana.cc" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/noirvana.cc" target="_blank" rel="noopener">Facebook</a><a href="https://line.me/R/ti/p/%40028lpadi" target="_blank" rel="noopener">LINE OA</a></div>
-  <div class="small"><span>© 2026 Noirvana. <span data-i18n="foot.rights">All rights reserved.</span></span><span>Life well lived.</span></div>
+  <nav aria-label="Footer"><span class="label" data-i18n="foot.explore">Explore</span><a href="../shop.html" data-i18n="nav.shop">Shop</a><a href="../index.html#process" data-i18n="nav.chapters">Process</a><a href="../index.html#story" data-i18n="nav.story">Our Story</a></nav>
+  <div class="follow">
+    <span class="label" data-i18n="foot.follow">Follow us</span>
+    <div class="icons"><a class="social" href="https://www.instagram.com/noirvana.cc" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2ZM12 6.8a5.2 5.2 0 1 0 0 10.4 5.2 5.2 0 0 0 0-10.4Zm0 2.2a3 3 0 1 1 0 6 3 3 0 0 1 0-6Zm5.6-4.1a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8Z"/></svg></a><a class="social" href="https://www.facebook.com/noirvana.cc" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-1.6 19.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.800-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.600.8-1.600 1.600V12h2.800l-.4 2.9h-2.3v7A10 10 0 0 0 12 2Z"/></svg></a></div>
+    <span class="label" data-i18n="foot.contact">Contact us</span>
+    <div class="icons"><a class="social" href="https://line.me/R/ti/p/%40028lpadi" target="_blank" rel="noopener" aria-label="LINE OA"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.2 3 1.500 6.700 1.500 11.300c0 4.100 3.700 7.500 8.700 8.200.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.6s5.900-3.500 8.100-6c1.500-1.600 2.500-3.300 2.500-5.200C22.500 6.700 17.800 3 12 3Z"/><path fill="none" stroke="var(--bg)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M5.6 9v4.4h1.900M9.3 9v4.4M11.3 13.400V9l2.800 4.400V9M18.2 9h-2.100v4.4h2.100M16.1 11.200h1.800"/></svg></a></div>
+  </div>
+  <div class="small"><span>© 2026 Noirvana. <span data-i18n="foot.rights">All rights reserved.</span></span></div>
 </footer>
-<script src="../assets/js/main.js?v=19"></script>
+<script src="../assets/js/main.js?v=72"></script>
 </body></html>

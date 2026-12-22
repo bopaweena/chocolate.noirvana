@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" data-title-en="Shop — Noirvana" data-title-th="สั่งซื้อ — Noirvana">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shop — Noirvana</title>
+<meta name="description" content="Pre-order Noirvana dark chocolate and ceremonial cacao. Order by Friday, delivered Sunday in Bangkok and nearby.">
+<meta name="theme-color" content="#0F0907">
+<meta property="og:title" content="Shop — Noirvana"><meta property="og:description" content="Pre-order Noirvana dark chocolate and ceremonial cacao. Order by Friday, delivered Sunday in Bangkok and nearby."><meta property="og:image" content="https://noirvana.cc/chocolate/assets/img/bars.jpg">
+<link rel="icon" href="assets/logo/mark-gold.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500&family=Outfit:wght@400;700&family=Noto+Sans+Thai:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css?v=72">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <a class="logo" href="index.html" aria-label="Noirvana home"><img src="assets/logo/mark-gold.png" alt="Noirvana"></a>
+  <nav class="nav" aria-label="Main">
+    <div class="links" id="menu">
+      <a href="shop.html" aria-current="page" data-i18n="nav.shop">Shop</a>
+      <a href="index.html#process" data-i18n="nav.chapters">Process</a>
+      <a href="index.html#story" data-i18n="nav.story">Our Story</a>
+      <div class="lang" role="group" aria-label="Language"><button data-l="en" aria-pressed="true">EN</button><button data-l="th" aria-pressed="false">TH</button></div>
+    </div>
+    <button type="button" class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+  </nav>
+</header>
+<main id="main" class="order">
+<section class="o-head"><p class="eyebrow" data-o="eyebrow">Shop</p><h1 data-o="title">Order our chocolate</h1><p data-o="lead">Choose what you like, then send your order to us on LINE.</p>
+  <ol class="how">
+    <li ontouchstart=""><span class="how-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="10" width="34" height="31" rx="4"/><path d="M7 19h34M16 6v8M32 6v8M17 30l5 5 9-10"/></svg></span><span data-o="s1">Order by Friday midnight</span></li>
+    <li ontouchstart=""><span class="how-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-18 24 24)"><path d="M13 7h13v8h9v26H13ZM13 15h13M13 24h22M13 33h22M24 15v26"/><path d="M31 5l8 1-1 8-8-1Z"/></g></svg></span><span data-o="s2">We make it on Saturday</span></li>
+    <li ontouchstart=""><span class="how-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="36" r="5"/><circle cx="37" cy="36" r="5"/><path d="M17 36h13c0-7 4-11 9-11l-5-14h-6M38 22l3 10M6 30c1-6 5-8 10-8h9l3 14"/><rect x="5" y="11" width="13" height="11" rx="2"/></svg></span><span data-o="s3">Delivered on Sunday</span></li>
+  </ol>
+  <p class="date" id="date"></p><p class="area" data-o="area">Bangkok and nearby only.</p>
+  <noscript><p>Please message us on LINE to order.</p></noscript></section>
+<section class="o-sec"><h2 data-o="sets">Gift box sets</h2><p data-o="setsD"></p><div id="sets" class="cards"></div></section>
+<section class="o-sec"><h2 data-o="single">Single-flavor bars &amp; boxes</h2><p data-o="singleD"></p><div id="singles"></div></section>
+<section class="o-sec"><h2 data-o="cacao">Ceremonial cacao</h2><p data-o="cacaoD"></p><div id="cacao" class="cards"></div></section>
+<section class="o-sec" id="checkout"><h2 data-o="details">Delivery details</h2>
+  <label class="field"><span data-o="name"></span><input id="name" autocomplete="name"></label>
+  <label class="field"><span data-o="phone"></span><input id="phone" type="tel" autocomplete="tel"></label>
+  <label class="check"><input type="checkbox" id="gift"><span data-o="gift"></span></label>
+  <div id="ownAddress"><label class="field"><span data-o="address"></span><textarea id="address" rows="3" autocomplete="street-address"></textarea></label></div>
+  <div id="giftFields" hidden><label class="field"><span data-o="rname"></span><input id="rname" ></label><label class="field"><span data-o="rphone"></span><input id="rphone" type="tel"></label><label class="field"><span data-o="raddress"></span><textarea id="raddress" rows="3" ></textarea></label><label class="field"><span data-o="note"></span><textarea id="note" rows="3" maxlength="200"></textarea></label></div>
+  <h2 data-o="summary">Your order</h2>
+  <ul id="summary" class="summary"></ul>
+  <p data-o="pay"></p>
+  <p id="status" class="status" role="status"></p>
+  <button type="button" class="btn big" id="send"><span data-o="send">Send order on LINE</span><span class="arrow" aria-hidden="true">→</span></button>
+  <p class="hint" data-o="help"></p>
+  <div class="alt"><button type="button" class="ghost" id="copy" data-o="copy">Copy order</button><a class="ghost" id="chat" target="_blank" rel="noopener" data-o="chat">Open our LINE chat</a></div>
+  <textarea id="fallback" rows="8" hidden readonly></textarea>
+</section>
+<dialog id="pick" aria-labelledby="pickTitle"><h3 id="pickTitle"></h3><p class="hint" id="pickHint"></p><div id="pickList"></div><div class="pick-foot"><button type="button" class="btn big" id="pickClose" data-o="done"></button></div></dialog>
+<div class="toast" id="toast" role="status"></div>
+<div class="orderbar" id="bar" hidden><span id="barText"></span><button type="button" class="btn" id="review"><span data-o="review">Review order</span></button></div>
+</main>
+<footer class="foot" id="contact">
+  <a class="logo" href="index.html" aria-label="Noirvana home"><img src="assets/logo/logo-gold.png" alt="Noirvana"></a>
+  <nav aria-label="Footer"><span class="label" data-i18n="foot.explore">Explore</span><a href="shop.html" data-i18n="nav.shop">Shop</a><a href="index.html#process" data-i18n="nav.chapters">Process</a><a href="index.html#story" data-i18n="nav.story">Our Story</a></nav>
+  <div class="follow">
+    <span class="label" data-i18n="foot.follow">Follow us</span>
+    <div class="icons"><a class="social" href="https://www.instagram.com/noirvana.cc" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2ZM12 6.8a5.2 5.2 0 1 0 0 10.4 5.2 5.2 0 0 0 0-10.4Zm0 2.2a3 3 0 1 1 0 6 3 3 0 0 1 0-6Zm5.6-4.1a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8Z"/></svg></a><a class="social" href="https://www.facebook.com/noirvana.cc" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-1.6 19.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.800-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.600.8-1.600 1.600V12h2.800l-.4 2.9h-2.3v7A10 10 0 0 0 12 2Z"/></svg></a></div>
+    <span class="label" data-i18n="foot.contact">Contact us</span>
+    <div class="icons"><a class="social" href="https://line.me/R/ti/p/%40028lpadi" target="_blank" rel="noopener" aria-label="LINE OA"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.2 3 1.500 6.700 1.500 11.300c0 4.100 3.700 7.500 8.700 8.200.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.6s5.900-3.500 8.100-6c1.500-1.600 2.500-3.300 2.500-5.200C22.500 6.700 17.800 3 12 3Z"/><path fill="none" stroke="var(--bg)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M5.6 9v4.4h1.900M9.3 9v4.4M11.3 13.400V9l2.800 4.400V9M18.2 9h-2.100v4.4h2.100M16.1 11.200h1.800"/></svg></a></div>
+  </div>
+  <div class="small"><span>© 2026 Noirvana. <span data-i18n="foot.rights">All rights reserved.</span></span></div>
+</footer>
+<script src="assets/js/main.js?v=72"></script>
+<script src="assets/js/order.js?v=72"></script>
+</body></html>
